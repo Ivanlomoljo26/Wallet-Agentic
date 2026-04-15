@@ -1,0 +1,9 @@
+{
+  "walletA": "0x08c8b7b2c3636a0067642dc2d06f35",
+  "walletB": "0x9af0c690f3ee530009d5b79931cc26",
+  "walletC": "0x5517723ed5e8fb0039d1d2059c3928",
+  "faucetAccountId": "mtst1aqmat9m63ctdsgz6xcyzpuprpulwk9vg",
+  "createdAt": "2026-04-11T02:55:00.000Z",
+  "network": "testing",
+  "isolated": true
+}

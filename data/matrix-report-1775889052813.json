@@ -1,0 +1,881 @@
+{
+  "startTime": "2026-04-11T06:05:24.156Z",
+  "endTime": "2026-04-11T06:30:52.811Z",
+  "totalDurationMs": 1528655,
+  "transactions": [
+    {
+      "index": 1,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-11T06:05:25.755Z",
+      "endTime": "2026-04-11T06:05:29.499Z",
+      "durationMs": 3744,
+      "error": "miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remote prover endpoint\n  help: Check if the configurati"
+    },
+    {
+      "index": 2,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-11T06:05:29.513Z",
+      "endTime": "2026-04-11T06:05:32.239Z",
+      "durationMs": 2726,
+      "error": "miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remote prover endpoint\n  help: Check if the configurati"
+    },
+    {
+      "index": 3,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-11T06:05:32.239Z",
+      "endTime": "2026-04-11T06:05:34.005Z",
+      "durationMs": 1766,
+      "error": "miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remote prover endpoint\n  help: Check if the configurati"
+    },
+    {
+      "index": 4,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-11T06:05:34.005Z",
+      "endTime": "2026-04-11T06:05:37.056Z",
+      "durationMs": 3051,
+      "error": "miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remote prover endpoint\n  help: Check if the configurati"
+    },
+    {
+      "index": 5,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-11T06:05:37.056Z",
+      "endTime": "2026-04-11T06:05:41.104Z",
+      "durationMs": 4048,
+      "error": "miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remote prover endpoint\n  help: Check if the configurati"
+    },
+    {
+      "index": 6,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-11T06:05:41.104Z",
+      "endTime": "2026-04-11T06:05:44.386Z",
+      "durationMs": 3282,
+      "error": "miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remote prover endpoint\n  help: Check if the configurati"
+    },
+    {
+      "index": 7,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-11T06:05:44.386Z",
+      "endTime": "2026-04-11T06:05:47.027Z",
+      "durationMs": 2641,
+      "error": "miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remote prover endpoint\n  help: Check if the configurati"
+    },
+    {
+      "index": 8,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-11T06:05:47.027Z",
+      "endTime": "2026-04-11T06:05:49.478Z",
+      "durationMs": 2451,
+      "error": "miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remote prover endpoint\n  help: Check if the configurati"
+    },
+    {
+      "index": 9,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-11T06:05:49.479Z",
+      "endTime": "2026-04-11T06:05:53.455Z",
+      "durationMs": 3976,
+      "error": "miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remote prover endpoint\n  help: Check if the configurati"
+    },
+    {
+      "index": 10,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-11T06:05:53.455Z",
+      "endTime": "2026-04-11T06:05:55.792Z",
+      "durationMs": 2337,
+      "error": "miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remote prover endpoint\n  help: Check if the configurati"
+    },
+    {
+      "index": 11,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0x63d23fc42fc79d2c10f331aea6ac12a29c882d90291088d755b28081c8ce2299",
+      "outputNoteId": "0xcf69ac2bf25b0153bf23cace83f266a638412ff5866575634e9bf2e2f0c7e884",
+      "startTime": "2026-04-11T06:05:55.792Z",
+      "endTime": "2026-04-11T06:06:02.791Z",
+      "durationMs": 6999
+    },
+    {
+      "index": 12,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0x875790b4191b92afd8470fc1eb2f21f04fd845740019cc85eeb1680f364676f4",
+      "outputNoteId": "0x0202be8177b18f09595e7e043d6174e8626a38c91b9af402ef39e9c2a6e03c9f",
+      "startTime": "2026-04-11T06:06:02.791Z",
+      "endTime": "2026-04-11T06:06:10.257Z",
+      "durationMs": 7466
+    },
+    {
+      "index": 13,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0x8f394786b7fd44b0371e72d6e1802a47b67cee0333840e30eeb78dd143c814e0",
+      "outputNoteId": "0x50102adf8bc73017717bfe7b07a396a730eca170aaad0f408f8c3fa1343f561b",
+      "startTime": "2026-04-11T06:06:10.258Z",
+      "endTime": "2026-04-11T06:06:20.939Z",
+      "durationMs": 10681
+    },
+    {
+      "index": 14,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0x73d75e00b023ccad4565ffab3a6623e68966849dde003b341f1b483c871e9c21",
+      "outputNoteId": "0x68d4a1a8d775b4c92b395887eb67cc4b572e99e4e69e8bc6aed5a08f96d29f42",
+      "startTime": "2026-04-11T06:06:20.939Z",
+      "endTime": "2026-04-11T06:06:38.197Z",
+      "durationMs": 17258
+    },
+    {
+      "index": 15,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0xc7004112bc2e853bc994d77beaa6865b22f9d68968bf0b256ba04993d1c43a5a",
+      "outputNoteId": "0xe27d4bf08ba2d3dfc36451f290b0d4d68114b8726d319acbdbc250bca0f93b91",
+      "startTime": "2026-04-11T06:06:38.197Z",
+      "endTime": "2026-04-11T06:06:57.912Z",
+      "durationMs": 19715
+    },
+    {
+      "index": 16,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0x7848bc34ae1909fcd499d6b8416c3b1f1ba83eb2c61118e210b6ddef097a9450",
+      "outputNoteId": "0x0e899931058f4dd0d29efd7c345863ea3f3c916b056151076bc746467b763f48",
+      "startTime": "2026-04-11T06:06:57.912Z",
+      "endTime": "2026-04-11T06:07:13.017Z",
+      "durationMs": 15105
+    },
+    {
+      "index": 17,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0x5ff9a74d672d96a47a31f50d55e25151e0c3db0ce91b86ae9cc4a6650fd9ce09",
+      "outputNoteId": "0x84c0e1b72a5e928bf786b226e165ae3ac41e775a6862f2eeb62289a73a75e170",
+      "startTime": "2026-04-11T06:07:13.017Z",
+      "endTime": "2026-04-11T06:07:27.037Z",
+      "durationMs": 14020
+    },
+    {
+      "index": 18,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0xbdb0584ad90acd2200cd62c18bea89b02b5a04637d52f0e9aef36913bacc4e4a",
+      "outputNoteId": "0x2f0cac8e62e615d91f00f4f0e7d01b22960738a3db728eb665e0e33bc9039bfe",
+      "startTime": "2026-04-11T06:07:27.037Z",
+      "endTime": "2026-04-11T06:07:38.489Z",
+      "durationMs": 11452
+    },
+    {
+      "index": 19,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0x0f13473e8b65da065204ddde8e8eb52a8d5d893423fcc3b08f153a261160896a",
+      "outputNoteId": "0xd5aa3068c9ac8f3798108bd4d3e9ce0bedebe39b2cc7449ce8e93c70f6583a6e",
+      "startTime": "2026-04-11T06:07:38.489Z",
+      "endTime": "2026-04-11T06:07:49.369Z",
+      "durationMs": 10880
+    },
+    {
+      "index": 20,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0x383cdde0b6ad386e92065637ead9831b79674d2f08eb90ccc911dfc052b7db20",
+      "outputNoteId": "0x005fd52cf47708ffe6029c92f804729bd00be7c1175bbbe50828fe1d01698dbb",
+      "startTime": "2026-04-11T06:07:49.369Z",
+      "endTime": "2026-04-11T06:07:57.541Z",
+      "durationMs": 8172
+    },
+    {
+      "index": 21,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-11T06:07:57.541Z",
+      "endTime": "2026-04-11T06:08:10.384Z",
+      "durationMs": 12843,
+      "error": "miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remote prover endpoint\n  help: Check if the configurati"
+    },
+    {
+      "index": 22,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-11T06:08:10.384Z",
+      "endTime": "2026-04-11T06:08:13.150Z",
+      "durationMs": 2766,
+      "error": "miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remote prover endpoint\n  help: Check if the configurati"
+    },
+    {
+      "index": 23,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-11T06:08:13.150Z",
+      "endTime": "2026-04-11T06:08:15.386Z",
+      "durationMs": 2236,
+      "error": "miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remote prover endpoint\n  help: Check if the configurati"
+    },
+    {
+      "index": 24,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-11T06:08:15.386Z",
+      "endTime": "2026-04-11T06:08:19.914Z",
+      "durationMs": 4528,
+      "error": "miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remote prover endpoint\n  help: Check if the configurati"
+    },
+    {
+      "index": 25,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-11T06:08:19.914Z",
+      "endTime": "2026-04-11T06:08:22.356Z",
+      "durationMs": 2442,
+      "error": "miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remote prover endpoint\n  help: Check if the configurati"
+    },
+    {
+      "index": 26,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-11T06:08:22.356Z",
+      "endTime": "2026-04-11T06:08:24.264Z",
+      "durationMs": 1908,
+      "error": "miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remote prover endpoint\n  help: Check if the configurati"
+    },
+    {
+      "index": 27,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-11T06:08:24.264Z",
+      "endTime": "2026-04-11T06:08:28.127Z",
+      "durationMs": 3863,
+      "error": "miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remote prover endpoint\n  help: Check if the configurati"
+    },
+    {
+      "index": 28,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-11T06:08:28.127Z",
+      "endTime": "2026-04-11T06:08:31.368Z",
+      "durationMs": 3241,
+      "error": "miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remote prover endpoint\n  help: Check if the configurati"
+    },
+    {
+      "index": 29,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-11T06:08:31.368Z",
+      "endTime": "2026-04-11T06:08:35.772Z",
+      "durationMs": 4404,
+      "error": "miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remote prover endpoint\n  help: Check if the configurati"
+    },
+    {
+      "index": 30,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-11T06:08:35.772Z",
+      "endTime": "2026-04-11T06:08:39.028Z",
+      "durationMs": 3256,
+      "error": "miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remote prover endpoint\n  help: Check if the configurati"
+    },
+    {
+      "index": 31,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "0xbd91d5b3503dd72fcb788a42bee64b40e1cf0e94ad4461b4e4170fd8e2e8e342",
+      "outputNoteId": "0x2a60bbf92e5bad882b82cba306962e581f936b20c5c9bb3ed876ef79d1e6619a",
+      "startTime": "2026-04-11T06:08:39.028Z",
+      "endTime": "2026-04-11T06:08:45.232Z",
+      "durationMs": 6204
+    },
+    {
+      "index": 32,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "0xbcebea69ee641593af1aa521ce657a337156de3c33d6bc7296f74b27a15d5249",
+      "outputNoteId": "0xa57b81c5e5381b1bd2e802417b2bee96604f0f67b3aafb5f721ec9fcdaa2300e",
+      "startTime": "2026-04-11T06:08:45.232Z",
+      "endTime": "2026-04-11T06:08:53.270Z",
+      "durationMs": 8038
+    },
+    {
+      "index": 33,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "0x04fb519f9ff06d0fe2d57043cfca0f524a3234317bf94d0f4b8012ed47ed55e8",
+      "outputNoteId": "0x137c5f4e5573174b40aa64f03b7e14aa08e22dff0c0f2f81f780aaee7752ded1",
+      "startTime": "2026-04-11T06:08:53.270Z",
+      "endTime": "2026-04-11T06:09:05.504Z",
+      "durationMs": 12234
+    },
+    {
+      "index": 34,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "0x6ad0d9f3b69c768ea638207b04c1cba37172d1980ce54a06280c9dc7a406a285",
+      "outputNoteId": "0x04827fac4f796b91f83993be6f5fc377e19a4d953ebdb35161f7c9f4d0153d71",
+      "startTime": "2026-04-11T06:09:05.505Z",
+      "endTime": "2026-04-11T06:09:18.387Z",
+      "durationMs": 12882
+    },
+    {
+      "index": 35,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "0x6d493de59a667daadc2473d0bee22b16bd7641ae81ed2578e12ee6e9d92fd99a",
+      "outputNoteId": "0xfacabdb8c3f3f48c77af038e18a787e3a4be5ee2b728c51faf0b0639a57a56d4",
+      "startTime": "2026-04-11T06:09:18.387Z",
+      "endTime": "2026-04-11T06:09:30.167Z",
+      "durationMs": 11780
+    },
+    {
+      "index": 36,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "0x287525d16d2eda0461e0b96996bf70ec24c090ed6a9e5243c2d4c02a163ca286",
+      "outputNoteId": "0x808a85f3185b87fa68faf206a65ec67b53d34491e73c6cd69f4342d369da392e",
+      "startTime": "2026-04-11T06:09:30.167Z",
+      "endTime": "2026-04-11T06:09:44.441Z",
+      "durationMs": 14274
+    },
+    {
+      "index": 37,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "0x5b2c2b4b8e371cf0376bf6ff13fa16455a73bfb68b63abe04a9d4e325babcb49",
+      "outputNoteId": "0x75d5ed992bd8dfa7701bc29c70be1a7ecdb0a5ef9d78e1fed6c85cf9b8cd7428",
+      "startTime": "2026-04-11T06:09:44.441Z",
+      "endTime": "2026-04-11T06:09:58.846Z",
+      "durationMs": 14405
+    },
+    {
+      "index": 38,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "0x40b4ba75896d3c7d6b778e9c12a0ad2d8172f99306e356258cf9ce4879d41f33",
+      "outputNoteId": "0xfaaa549fad4786a7423616d2cfcacbdc2c0f404b6b124f8cbe139a6cd2e8fca2",
+      "startTime": "2026-04-11T06:09:58.846Z",
+      "endTime": "2026-04-11T06:10:11.343Z",
+      "durationMs": 12497
+    },
+    {
+      "index": 39,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "0x9c3f5fd4e5b6a171b498dbc3740300518282527b9c0485c37172411427d38d56",
+      "outputNoteId": "0xf324a141f06ff24f6e5bd9b90ec18c445e0349db4f6cc6653e6037335d4ffa3c",
+      "startTime": "2026-04-11T06:10:11.343Z",
+      "endTime": "2026-04-11T06:10:23.519Z",
+      "durationMs": 12176
+    },
+    {
+      "index": 40,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "0x69fa940279e51229ceba25b29cd6b1da9fd179e8d627928aec3eed051ca1566c",
+      "outputNoteId": "0xccfecfde45969f3be296889a99afc1701041876b3e92906ab6ed33f7b90fcca6",
+      "startTime": "2026-04-11T06:10:23.519Z",
+      "endTime": "2026-04-11T06:10:38.805Z",
+      "durationMs": 15286
+    }
+  ],
+  "noteConsumption": [
+    {
+      "noteId": "0xcf69ac2bf25b0153bf23cace83f266a638412ff5866575634e9bf2e2f0c7e884",
+      "txIndex": 11,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-11T06:06:02.791Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T06:11:51.064Z",
+      "consumptionMs": 348273
+    },
+    {
+      "noteId": "0x0202be8177b18f09595e7e043d6174e8626a38c91b9af402ef39e9c2a6e03c9f",
+      "txIndex": 12,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-11T06:06:10.257Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T06:11:51.064Z",
+      "consumptionMs": 340807
+    },
+    {
+      "noteId": "0x50102adf8bc73017717bfe7b07a396a730eca170aaad0f408f8c3fa1343f561b",
+      "txIndex": 13,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-11T06:06:20.939Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T06:11:51.064Z",
+      "consumptionMs": 330125
+    },
+    {
+      "noteId": "0x68d4a1a8d775b4c92b395887eb67cc4b572e99e4e69e8bc6aed5a08f96d29f42",
+      "txIndex": 14,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-11T06:06:38.197Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T06:11:51.064Z",
+      "consumptionMs": 312867
+    },
+    {
+      "noteId": "0xe27d4bf08ba2d3dfc36451f290b0d4d68114b8726d319acbdbc250bca0f93b91",
+      "txIndex": 15,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-11T06:06:57.912Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T06:11:51.064Z",
+      "consumptionMs": 293152
+    },
+    {
+      "noteId": "0x0e899931058f4dd0d29efd7c345863ea3f3c916b056151076bc746467b763f48",
+      "txIndex": 16,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-11T06:07:13.017Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T06:11:51.064Z",
+      "consumptionMs": 278047
+    },
+    {
+      "noteId": "0x84c0e1b72a5e928bf786b226e165ae3ac41e775a6862f2eeb62289a73a75e170",
+      "txIndex": 17,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-11T06:07:27.037Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T06:11:51.064Z",
+      "consumptionMs": 264027
+    },
+    {
+      "noteId": "0x2f0cac8e62e615d91f00f4f0e7d01b22960738a3db728eb665e0e33bc9039bfe",
+      "txIndex": 18,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-11T06:07:38.489Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T06:11:51.064Z",
+      "consumptionMs": 252575
+    },
+    {
+      "noteId": "0xd5aa3068c9ac8f3798108bd4d3e9ce0bedebe39b2cc7449ce8e93c70f6583a6e",
+      "txIndex": 19,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-11T06:07:49.369Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T06:11:51.064Z",
+      "consumptionMs": 241695
+    },
+    {
+      "noteId": "0x005fd52cf47708ffe6029c92f804729bd00be7c1175bbbe50828fe1d01698dbb",
+      "txIndex": 20,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-11T06:07:57.541Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T06:11:51.064Z",
+      "consumptionMs": 233523
+    },
+    {
+      "noteId": "0x2a60bbf92e5bad882b82cba306962e581f936b20c5c9bb3ed876ef79d1e6619a",
+      "txIndex": 31,
+      "batch": "Local / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-11T06:08:45.232Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0xa57b81c5e5381b1bd2e802417b2bee96604f0f67b3aafb5f721ec9fcdaa2300e",
+      "txIndex": 32,
+      "batch": "Local / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-11T06:08:53.270Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0x137c5f4e5573174b40aa64f03b7e14aa08e22dff0c0f2f81f780aaee7752ded1",
+      "txIndex": 33,
+      "batch": "Local / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-11T06:09:05.504Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0x04827fac4f796b91f83993be6f5fc377e19a4d953ebdb35161f7c9f4d0153d71",
+      "txIndex": 34,
+      "batch": "Local / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-11T06:09:18.387Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0xfacabdb8c3f3f48c77af038e18a787e3a4be5ee2b728c51faf0b0639a57a56d4",
+      "txIndex": 35,
+      "batch": "Local / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-11T06:09:30.167Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0x808a85f3185b87fa68faf206a65ec67b53d34491e73c6cd69f4342d369da392e",
+      "txIndex": 36,
+      "batch": "Local / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-11T06:09:44.441Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0x75d5ed992bd8dfa7701bc29c70be1a7ecdb0a5ef9d78e1fed6c85cf9b8cd7428",
+      "txIndex": 37,
+      "batch": "Local / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-11T06:09:58.846Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0xfaaa549fad4786a7423616d2cfcacbdc2c0f404b6b124f8cbe139a6cd2e8fca2",
+      "txIndex": 38,
+      "batch": "Local / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-11T06:10:11.343Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0xf324a141f06ff24f6e5bd9b90ec18c445e0349db4f6cc6653e6037335d4ffa3c",
+      "txIndex": 39,
+      "batch": "Local / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-11T06:10:23.519Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0xccfecfde45969f3be296889a99afc1701041876b3e92906ab6ed33f7b90fcca6",
+      "txIndex": 40,
+      "batch": "Local / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-11T06:10:38.805Z",
+      "status": "problem"
+    }
+  ],
+  "batchSummaries": [
+    {
+      "name": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "totalTxs": 10,
+      "successfulTxs": 0,
+      "failedTxs": 10,
+      "avgDurationMs": 0,
+      "minDurationMs": 0,
+      "maxDurationMs": 0,
+      "durations": []
+    },
+    {
+      "name": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "totalTxs": 10,
+      "successfulTxs": 10,
+      "failedTxs": 0,
+      "avgDurationMs": 12175,
+      "minDurationMs": 6999,
+      "maxDurationMs": 19715,
+      "durations": [
+        6999,
+        7466,
+        10681,
+        17258,
+        19715,
+        15105,
+        14020,
+        11452,
+        10880,
+        8172
+      ]
+    },
+    {
+      "name": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "totalTxs": 10,
+      "successfulTxs": 0,
+      "failedTxs": 10,
+      "avgDurationMs": 0,
+      "minDurationMs": 0,
+      "maxDurationMs": 0,
+      "durations": []
+    },
+    {
+      "name": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "totalTxs": 10,
+      "successfulTxs": 10,
+      "failedTxs": 0,
+      "avgDurationMs": 11978,
+      "minDurationMs": 6204,
+      "maxDurationMs": 15286,
+      "durations": [
+        6204,
+        8038,
+        12234,
+        12882,
+        11780,
+        14274,
+        14405,
+        12497,
+        12176,
+        15286
+      ]
+    }
+  ],
+  "ntlReport": {
+    "totalSent": 20,
+    "totalReceived": 10,
+    "missing": [
+      {
+        "noteId": "0x2a60bbf92e5bad882b82cba306962e581f936b20c5c9bb3ed876ef79d1e6619a",
+        "txIndex": 31,
+        "batch": "Local / Public",
+        "noteType": "public",
+        "sentAt": "2026-04-11T06:08:45.232Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0xa57b81c5e5381b1bd2e802417b2bee96604f0f67b3aafb5f721ec9fcdaa2300e",
+        "txIndex": 32,
+        "batch": "Local / Public",
+        "noteType": "public",
+        "sentAt": "2026-04-11T06:08:53.270Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0x137c5f4e5573174b40aa64f03b7e14aa08e22dff0c0f2f81f780aaee7752ded1",
+        "txIndex": 33,
+        "batch": "Local / Public",
+        "noteType": "public",
+        "sentAt": "2026-04-11T06:09:05.504Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0x04827fac4f796b91f83993be6f5fc377e19a4d953ebdb35161f7c9f4d0153d71",
+        "txIndex": 34,
+        "batch": "Local / Public",
+        "noteType": "public",
+        "sentAt": "2026-04-11T06:09:18.387Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0xfacabdb8c3f3f48c77af038e18a787e3a4be5ee2b728c51faf0b0639a57a56d4",
+        "txIndex": 35,
+        "batch": "Local / Public",
+        "noteType": "public",
+        "sentAt": "2026-04-11T06:09:30.167Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0x808a85f3185b87fa68faf206a65ec67b53d34491e73c6cd69f4342d369da392e",
+        "txIndex": 36,
+        "batch": "Local / Public",
+        "noteType": "public",
+        "sentAt": "2026-04-11T06:09:44.441Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0x75d5ed992bd8dfa7701bc29c70be1a7ecdb0a5ef9d78e1fed6c85cf9b8cd7428",
+        "txIndex": 37,
+        "batch": "Local / Public",
+        "noteType": "public",
+        "sentAt": "2026-04-11T06:09:58.846Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0xfaaa549fad4786a7423616d2cfcacbdc2c0f404b6b124f8cbe139a6cd2e8fca2",
+        "txIndex": 38,
+        "batch": "Local / Public",
+        "noteType": "public",
+        "sentAt": "2026-04-11T06:10:11.343Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0xf324a141f06ff24f6e5bd9b90ec18c445e0349db4f6cc6653e6037335d4ffa3c",
+        "txIndex": 39,
+        "batch": "Local / Public",
+        "noteType": "public",
+        "sentAt": "2026-04-11T06:10:23.519Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0xccfecfde45969f3be296889a99afc1701041876b3e92906ab6ed33f7b90fcca6",
+        "txIndex": 40,
+        "batch": "Local / Public",
+        "noteType": "public",
+        "sentAt": "2026-04-11T06:10:38.805Z",
+        "status": "problem"
+      }
+    ],
+    "delayed": [
+      {
+        "noteId": "0xcf69ac2bf25b0153bf23cace83f266a638412ff5866575634e9bf2e2f0c7e884",
+        "txIndex": 11,
+        "batch": "Local / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-11T06:06:02.791Z",
+        "status": "consumed",
+        "consumedAt": "2026-04-11T06:11:51.064Z",
+        "consumptionMs": 348273
+      },
+      {
+        "noteId": "0x0202be8177b18f09595e7e043d6174e8626a38c91b9af402ef39e9c2a6e03c9f",
+        "txIndex": 12,
+        "batch": "Local / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-11T06:06:10.257Z",
+        "status": "consumed",
+        "consumedAt": "2026-04-11T06:11:51.064Z",
+        "consumptionMs": 340807
+      },
+      {
+        "noteId": "0x50102adf8bc73017717bfe7b07a396a730eca170aaad0f408f8c3fa1343f561b",
+        "txIndex": 13,
+        "batch": "Local / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-11T06:06:20.939Z",
+        "status": "consumed",
+        "consumedAt": "2026-04-11T06:11:51.064Z",
+        "consumptionMs": 330125
+      },
+      {
+        "noteId": "0x68d4a1a8d775b4c92b395887eb67cc4b572e99e4e69e8bc6aed5a08f96d29f42",
+        "txIndex": 14,
+        "batch": "Local / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-11T06:06:38.197Z",
+        "status": "consumed",
+        "consumedAt": "2026-04-11T06:11:51.064Z",
+        "consumptionMs": 312867
+      }
+    ]
+  },
+  "issues": [
+    "Tx #1 (Delegated / Private) failed: miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remot",
+    "Tx #2 (Delegated / Private) failed: miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remot",
+    "Tx #3 (Delegated / Private) failed: miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remot",
+    "Tx #4 (Delegated / Private) failed: miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remot",
+    "Tx #5 (Delegated / Private) failed: miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remot",
+    "Tx #6 (Delegated / Private) failed: miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remot",
+    "Tx #7 (Delegated / Private) failed: miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remot",
+    "Tx #8 (Delegated / Private) failed: miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remot",
+    "Tx #9 (Delegated / Private) failed: miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remot",
+    "Tx #10 (Delegated / Private) failed: miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remot",
+    "Tx #21 (Delegated / Public) failed: miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remot",
+    "Tx #22 (Delegated / Public) failed: miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remot",
+    "Tx #23 (Delegated / Public) failed: miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remot",
+    "Tx #24 (Delegated / Public) failed: miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remot",
+    "Tx #25 (Delegated / Public) failed: miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remot",
+    "Tx #26 (Delegated / Public) failed: miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remot",
+    "Tx #27 (Delegated / Public) failed: miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remot",
+    "Tx #28 (Delegated / Public) failed: miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remot",
+    "Tx #29 (Delegated / Public) failed: miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remot",
+    "Tx #30 (Delegated / Public) failed: miden-client send failed (exit 1): Error: cli::config_error\n\n  × config error: remote prover endpoint is not set in the configuration file\n  ╰─▶ Remot",
+    "PROBLEM: Note from tx #31 stuck for >20min — 0x2a60bbf92e5bad882b82cba306962e581f936b20c5c9bb3ed876ef79d1e6619a",
+    "PROBLEM: Note from tx #32 stuck for >20min — 0xa57b81c5e5381b1bd2e802417b2bee96604f0f67b3aafb5f721ec9fcdaa2300e",
+    "PROBLEM: Note from tx #33 stuck for >20min — 0x137c5f4e5573174b40aa64f03b7e14aa08e22dff0c0f2f81f780aaee7752ded1",
+    "PROBLEM: Note from tx #34 stuck for >20min — 0x04827fac4f796b91f83993be6f5fc377e19a4d953ebdb35161f7c9f4d0153d71",
+    "PROBLEM: Note from tx #35 stuck for >20min — 0xfacabdb8c3f3f48c77af038e18a787e3a4be5ee2b728c51faf0b0639a57a56d4",
+    "PROBLEM: Note from tx #36 stuck for >20min — 0x808a85f3185b87fa68faf206a65ec67b53d34491e73c6cd69f4342d369da392e",
+    "PROBLEM: Note from tx #37 stuck for >20min — 0x75d5ed992bd8dfa7701bc29c70be1a7ecdb0a5ef9d78e1fed6c85cf9b8cd7428",
+    "PROBLEM: Note from tx #38 stuck for >20min — 0xfaaa549fad4786a7423616d2cfcacbdc2c0f404b6b124f8cbe139a6cd2e8fca2",
+    "PROBLEM: Note from tx #39 stuck for >20min — 0xf324a141f06ff24f6e5bd9b90ec18c445e0349db4f6cc6653e6037335d4ffa3c",
+    "PROBLEM: Note from tx #40 stuck for >20min — 0xccfecfde45969f3be296889a99afc1701041876b3e92906ab6ed33f7b90fcca6"
+  ]
+}

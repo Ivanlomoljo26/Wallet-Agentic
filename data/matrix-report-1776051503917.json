@@ -1,0 +1,924 @@
+{
+  "startTime": "2026-04-13T03:15:48.431Z",
+  "endTime": "2026-04-13T03:38:23.914Z",
+  "totalDurationMs": 1355483,
+  "transactions": [
+    {
+      "index": 1,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "0x342a9ac3745dd1c3b88590eb3b29259d38335387cb49fd53162955f4c25bcd46",
+      "outputNoteId": "0x19f525b9fe5518c60e5bbe18bfbd7eb5150cce17a759281fa3d2818369818cdc",
+      "startTime": "2026-04-13T03:15:51.867Z",
+      "endTime": "2026-04-13T03:16:00.250Z",
+      "durationMs": 8383
+    },
+    {
+      "index": 2,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "0x9ddc2912854436e81adaed8a56f17f9b0a613faf063a0235f89a73976ca740cc",
+      "outputNoteId": "0x9649f2ab7154c7069c046bcb14c43882abf23713c0a92cade4f2280c24e4d9c6",
+      "startTime": "2026-04-13T03:16:00.316Z",
+      "endTime": "2026-04-13T03:16:07.741Z",
+      "durationMs": 7425
+    },
+    {
+      "index": 3,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "0xc54ea0cb0ecfcffc28b6aeb6e4bfff9826e25f2a6984dd14aef7c7315b3f227b",
+      "outputNoteId": "0x194f0bead19831b2ea574603add48f54a272225d7e427d1f2e0eb34dab639fc6",
+      "startTime": "2026-04-13T03:16:07.742Z",
+      "endTime": "2026-04-13T03:16:16.015Z",
+      "durationMs": 8273
+    },
+    {
+      "index": 4,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "0xdbfc22bd0503cab9aa2dfc9a861b5ca92ccc1a96f0679b2890d33140d3c67a2b",
+      "outputNoteId": "0x326ced8ff2418f6a1ae787085e5f0afcd71d1bcb4a455c861f897c606785d498",
+      "startTime": "2026-04-13T03:16:16.015Z",
+      "endTime": "2026-04-13T03:16:24.669Z",
+      "durationMs": 8654
+    },
+    {
+      "index": 5,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "0x41e6919de2598b6adaae89e3b5cb382a4dc218335a045b14fe292f18e9cf6ccb",
+      "outputNoteId": "0xc03324527df72adbab17617c48e655b2c0b98de970e1e56ac0aed5076db6d5ae",
+      "startTime": "2026-04-13T03:16:24.669Z",
+      "endTime": "2026-04-13T03:16:33.165Z",
+      "durationMs": 8496
+    },
+    {
+      "index": 6,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "0xbd298cd52fb502f01a1b6a414bcb1f196796bb720486956a71ea80e2c245a840",
+      "outputNoteId": "0x0e8ab514cdc4800f76fd8730c26a3ca36c256c20c8a691b7aab4a9b0022988e6",
+      "startTime": "2026-04-13T03:16:33.165Z",
+      "endTime": "2026-04-13T03:16:41.626Z",
+      "durationMs": 8461
+    },
+    {
+      "index": 7,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "0xd410bce8ccf13e1cafc1a7be48a873e411e57e27660ca92f1b8b7308ecc7d863",
+      "outputNoteId": "0xac92cb776d8291878cc7e4500bd7235eb276c6d7fb1922444d37b15e5ee32234",
+      "startTime": "2026-04-13T03:16:41.626Z",
+      "endTime": "2026-04-13T03:16:50.013Z",
+      "durationMs": 8387
+    },
+    {
+      "index": 8,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "0x20e3c5b74b587f1c81b005b1af97111bb2f99a2654c07afa10a0835bebd38fcc",
+      "outputNoteId": "0x21e7a41cc6e831871176b5974d486fabb2a6809fde565e7f31fcd6971668a125",
+      "startTime": "2026-04-13T03:16:50.014Z",
+      "endTime": "2026-04-13T03:16:57.926Z",
+      "durationMs": 7912
+    },
+    {
+      "index": 9,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-13T03:16:57.927Z",
+      "endTime": "2026-04-13T03:17:06.190Z",
+      "durationMs": 8263,
+      "error": "miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: RPC error\n  ├─▶ RPC error\n  ├─▶ request to Miden node failed (submit_proven_transaction): invalid\n  │   request parameter"
+    },
+    {
+      "index": 10,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "0xddbceba2bc94b5b4d725a4566c6e3fca91e25f3825e7ce84cf96435f8234af7d",
+      "outputNoteId": "0x37aad222097a622a7d55feaa73d9d8db5a1dbc217ade07f5fff475b2ca5475d3",
+      "startTime": "2026-04-13T03:17:06.190Z",
+      "endTime": "2026-04-13T03:17:13.812Z",
+      "durationMs": 7622
+    },
+    {
+      "index": 11,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0xd7481da7ce199f2ceeed8bfd422bc5dc06c5c6e083b5868dd16e7f53a0475336",
+      "outputNoteId": "0xec3f4f076d745d856854969f68522bcb014abcc254d0813a40623bc0abe17f87",
+      "startTime": "2026-04-13T03:17:13.812Z",
+      "endTime": "2026-04-13T03:17:19.247Z",
+      "durationMs": 5435
+    },
+    {
+      "index": 12,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0x8a90e386fa2be2c90d45bea128380db8279101df8cbe8afa8fd44485420e4750",
+      "outputNoteId": "0x68d02a9d6576f7a758a48f185ef6fa5d5aaf4e98aab38685039eb326dfe04b81",
+      "startTime": "2026-04-13T03:17:19.247Z",
+      "endTime": "2026-04-13T03:17:25.345Z",
+      "durationMs": 6098
+    },
+    {
+      "index": 13,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0x2206bf444041af7ef8e61f1ec77416daf105d234bc90752ac6e913bb3801619b",
+      "outputNoteId": "0x33bc82c3a9dedcf9d2d8f9d61390d8e03a00de9ee5c9f9cda95c4ce34b67fced",
+      "startTime": "2026-04-13T03:17:25.345Z",
+      "endTime": "2026-04-13T03:17:32.831Z",
+      "durationMs": 7486
+    },
+    {
+      "index": 14,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0x391ac02013818f80e9a9bc6bb93bf848965c3f2c80ccef5e35bc74bb68fac471",
+      "outputNoteId": "0x11bd1000b0c0bc2f85842814862185c04674fe3c98ab14de5f0f88a9d42f66fc",
+      "startTime": "2026-04-13T03:17:32.831Z",
+      "endTime": "2026-04-13T03:17:39.549Z",
+      "durationMs": 6718
+    },
+    {
+      "index": 15,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0x6b01b4552702a6d8cf0e681d0b9e3b924e91f840d04aafda197ca766cf2ce91c",
+      "outputNoteId": "0xfd1fa9593915abe7177a362e1f7956a94d0761b5841ff8da37d673cfe611c659",
+      "startTime": "2026-04-13T03:17:39.549Z",
+      "endTime": "2026-04-13T03:17:45.604Z",
+      "durationMs": 6055
+    },
+    {
+      "index": 16,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0x646427e832ed3c1c08e65dc5ec7e7b1c7abedc7a3df8f34b37dd2d7b3add46c9",
+      "outputNoteId": "0x99432df202789c8fada09c2c78d30c2ecc8dc061ea341d3bfb73b6bbec238f8e",
+      "startTime": "2026-04-13T03:17:45.604Z",
+      "endTime": "2026-04-13T03:17:52.045Z",
+      "durationMs": 6441
+    },
+    {
+      "index": 17,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0x483a9394f7269d6b3e832fb560876cc9e03caa340db61a6b1d19065c8c588f81",
+      "outputNoteId": "0x94124b2735731c140c6a2dd1abf0aee805faad23aeabaab9345cf6f23d44fa6e",
+      "startTime": "2026-04-13T03:17:52.045Z",
+      "endTime": "2026-04-13T03:17:58.542Z",
+      "durationMs": 6497
+    },
+    {
+      "index": 18,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0x33e826e320e9ac3f77bf9862ab6446dc377192861f4ab87979e948e98d0922af",
+      "outputNoteId": "0x448e4e8f77e9f781e161ea9588cb333d11ecbfea18d83046b65f4ca228b0fe07",
+      "startTime": "2026-04-13T03:17:58.542Z",
+      "endTime": "2026-04-13T03:18:05.321Z",
+      "durationMs": 6779
+    },
+    {
+      "index": 19,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0x86eceb3a7c7310cd452f8c6b05f59a00d8d5abe0feda165ebdad6b2ee4bf53bc",
+      "outputNoteId": "0x55099ae6fd052a7ba9ce257fc6385eb8ffdd0bb477f7ddc1a2eeacdb98a899c7",
+      "startTime": "2026-04-13T03:18:05.321Z",
+      "endTime": "2026-04-13T03:18:10.731Z",
+      "durationMs": 5410
+    },
+    {
+      "index": 20,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0x97d38631b05390cfc73706a8a0f6fa431c496580c8b8ed82160599f58d70dce8",
+      "outputNoteId": "0xccfaad6ca00190d5f9b7ace0d312d0dddaadaee568d8e0d02384e18ba9ebc786",
+      "startTime": "2026-04-13T03:18:10.731Z",
+      "endTime": "2026-04-13T03:18:16.594Z",
+      "durationMs": 5863
+    },
+    {
+      "index": 21,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "0x38e23eea42030f2a68baccf0ef99fbac077e716a64afbb5a1083f8090aca6ced",
+      "outputNoteId": "0x61af1bfe6f8edbbbfa16370ad4141873068a494e8448676f60ca56abaf13cfb9",
+      "startTime": "2026-04-13T03:18:16.594Z",
+      "endTime": "2026-04-13T03:18:25.437Z",
+      "durationMs": 8843
+    },
+    {
+      "index": 22,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-13T03:18:25.437Z",
+      "endTime": "2026-04-13T03:18:29.169Z",
+      "durationMs": 3732,
+      "error": "miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible asset amount 7989272 would underflow\n\n\nExecuting t"
+    },
+    {
+      "index": 23,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-13T03:18:29.169Z",
+      "endTime": "2026-04-13T03:18:32.226Z",
+      "durationMs": 3057,
+      "error": "miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible asset amount 7989272 would underflow\n\n\nExecuting t"
+    },
+    {
+      "index": 24,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-13T03:18:32.226Z",
+      "endTime": "2026-04-13T03:18:34.821Z",
+      "durationMs": 2595,
+      "error": "miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible asset amount 7989272 would underflow\n\n\nExecuting t"
+    },
+    {
+      "index": 25,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-13T03:18:34.821Z",
+      "endTime": "2026-04-13T03:18:37.687Z",
+      "durationMs": 2866,
+      "error": "miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible asset amount 7989272 would underflow\n\n\nExecuting t"
+    },
+    {
+      "index": 26,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-13T03:18:37.688Z",
+      "endTime": "2026-04-13T03:18:40.201Z",
+      "durationMs": 2513,
+      "error": "miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible asset amount 7989272 would underflow\n\n\nExecuting t"
+    },
+    {
+      "index": 27,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-13T03:18:40.201Z",
+      "endTime": "2026-04-13T03:18:42.748Z",
+      "durationMs": 2547,
+      "error": "miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible asset amount 7989272 would underflow\n\n\nExecuting t"
+    },
+    {
+      "index": 28,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-13T03:18:42.748Z",
+      "endTime": "2026-04-13T03:18:45.280Z",
+      "durationMs": 2532,
+      "error": "miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible asset amount 7989272 would underflow\n\n\nExecuting t"
+    },
+    {
+      "index": 29,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-13T03:18:45.280Z",
+      "endTime": "2026-04-13T03:18:47.820Z",
+      "durationMs": 2540,
+      "error": "miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible asset amount 7989272 would underflow\n\n\nExecuting t"
+    },
+    {
+      "index": 30,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-13T03:18:47.821Z",
+      "endTime": "2026-04-13T03:18:50.404Z",
+      "durationMs": 2583,
+      "error": "miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible asset amount 7989272 would underflow\n\n\nExecuting t"
+    },
+    {
+      "index": 31,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-13T03:18:50.405Z",
+      "endTime": "2026-04-13T03:18:53.082Z",
+      "durationMs": 2677,
+      "error": "miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible asset amount 7989272 would underflow\n\n\nExecuting t"
+    },
+    {
+      "index": 32,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-13T03:18:53.082Z",
+      "endTime": "2026-04-13T03:18:56.502Z",
+      "durationMs": 3420,
+      "error": "miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible asset amount 7989272 would underflow\n\n\nExecuting t"
+    },
+    {
+      "index": 33,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-13T03:18:56.502Z",
+      "endTime": "2026-04-13T03:18:59.342Z",
+      "durationMs": 2840,
+      "error": "miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible asset amount 7989272 would underflow\n\n\nExecuting t"
+    },
+    {
+      "index": 34,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-13T03:18:59.342Z",
+      "endTime": "2026-04-13T03:19:02.136Z",
+      "durationMs": 2794,
+      "error": "miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible asset amount 7989272 would underflow\n\n\nExecuting t"
+    },
+    {
+      "index": 35,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-13T03:19:02.136Z",
+      "endTime": "2026-04-13T03:19:04.959Z",
+      "durationMs": 2823,
+      "error": "miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible asset amount 7989272 would underflow\n\n\nExecuting t"
+    },
+    {
+      "index": 36,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-13T03:19:04.959Z",
+      "endTime": "2026-04-13T03:19:08.098Z",
+      "durationMs": 3139,
+      "error": "miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible asset amount 7989272 would underflow\n\n\nExecuting t"
+    },
+    {
+      "index": 37,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-13T03:19:08.098Z",
+      "endTime": "2026-04-13T03:19:11.479Z",
+      "durationMs": 3381,
+      "error": "miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible asset amount 7989272 would underflow\n\n\nExecuting t"
+    },
+    {
+      "index": 38,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-13T03:19:11.480Z",
+      "endTime": "2026-04-13T03:19:14.581Z",
+      "durationMs": 3101,
+      "error": "miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible asset amount 7989272 would underflow\n\n\nExecuting t"
+    },
+    {
+      "index": 39,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-13T03:19:14.581Z",
+      "endTime": "2026-04-13T03:19:17.264Z",
+      "durationMs": 2683,
+      "error": "miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible asset amount 7989247 would underflow\n\n\nExecuting t"
+    },
+    {
+      "index": 40,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "",
+      "outputNoteId": "",
+      "startTime": "2026-04-13T03:19:17.264Z",
+      "endTime": "2026-04-13T03:19:19.976Z",
+      "durationMs": 2712,
+      "error": "miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible asset amount 7989247 would underflow\n\n\nExecuting t"
+    }
+  ],
+  "noteConsumption": [
+    {
+      "noteId": "0x19f525b9fe5518c60e5bbe18bfbd7eb5150cce17a759281fa3d2818369818cdc",
+      "txIndex": 1,
+      "batch": "Delegated / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-13T03:16:00.250Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0x9649f2ab7154c7069c046bcb14c43882abf23713c0a92cade4f2280c24e4d9c6",
+      "txIndex": 2,
+      "batch": "Delegated / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-13T03:16:07.741Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0x194f0bead19831b2ea574603add48f54a272225d7e427d1f2e0eb34dab639fc6",
+      "txIndex": 3,
+      "batch": "Delegated / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-13T03:16:16.015Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0x326ced8ff2418f6a1ae787085e5f0afcd71d1bcb4a455c861f897c606785d498",
+      "txIndex": 4,
+      "batch": "Delegated / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-13T03:16:24.669Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0xc03324527df72adbab17617c48e655b2c0b98de970e1e56ac0aed5076db6d5ae",
+      "txIndex": 5,
+      "batch": "Delegated / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-13T03:16:33.165Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0x0e8ab514cdc4800f76fd8730c26a3ca36c256c20c8a691b7aab4a9b0022988e6",
+      "txIndex": 6,
+      "batch": "Delegated / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-13T03:16:41.626Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0xac92cb776d8291878cc7e4500bd7235eb276c6d7fb1922444d37b15e5ee32234",
+      "txIndex": 7,
+      "batch": "Delegated / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-13T03:16:50.013Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0x21e7a41cc6e831871176b5974d486fabb2a6809fde565e7f31fcd6971668a125",
+      "txIndex": 8,
+      "batch": "Delegated / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-13T03:16:57.926Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0x37aad222097a622a7d55feaa73d9d8db5a1dbc217ade07f5fff475b2ca5475d3",
+      "txIndex": 10,
+      "batch": "Delegated / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-13T03:17:13.812Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0xec3f4f076d745d856854969f68522bcb014abcc254d0813a40623bc0abe17f87",
+      "txIndex": 11,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-13T03:17:19.247Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0x68d02a9d6576f7a758a48f185ef6fa5d5aaf4e98aab38685039eb326dfe04b81",
+      "txIndex": 12,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-13T03:17:25.345Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0x33bc82c3a9dedcf9d2d8f9d61390d8e03a00de9ee5c9f9cda95c4ce34b67fced",
+      "txIndex": 13,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-13T03:17:32.831Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0x11bd1000b0c0bc2f85842814862185c04674fe3c98ab14de5f0f88a9d42f66fc",
+      "txIndex": 14,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-13T03:17:39.549Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0xfd1fa9593915abe7177a362e1f7956a94d0761b5841ff8da37d673cfe611c659",
+      "txIndex": 15,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-13T03:17:45.604Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0x99432df202789c8fada09c2c78d30c2ecc8dc061ea341d3bfb73b6bbec238f8e",
+      "txIndex": 16,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-13T03:17:52.045Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0x94124b2735731c140c6a2dd1abf0aee805faad23aeabaab9345cf6f23d44fa6e",
+      "txIndex": 17,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-13T03:17:58.542Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0x448e4e8f77e9f781e161ea9588cb333d11ecbfea18d83046b65f4ca228b0fe07",
+      "txIndex": 18,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-13T03:18:05.321Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0x55099ae6fd052a7ba9ce257fc6385eb8ffdd0bb477f7ddc1a2eeacdb98a899c7",
+      "txIndex": 19,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-13T03:18:10.731Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0xccfaad6ca00190d5f9b7ace0d312d0dddaadaee568d8e0d02384e18ba9ebc786",
+      "txIndex": 20,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-13T03:18:16.594Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0x61af1bfe6f8edbbbfa16370ad4141873068a494e8448676f60ca56abaf13cfb9",
+      "txIndex": 21,
+      "batch": "Delegated / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-13T03:18:25.437Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-13T03:20:31.013Z",
+      "consumptionMs": 125576
+    }
+  ],
+  "batchSummaries": [
+    {
+      "name": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "totalTxs": 10,
+      "successfulTxs": 9,
+      "failedTxs": 1,
+      "avgDurationMs": 8179,
+      "minDurationMs": 7425,
+      "maxDurationMs": 8654,
+      "durations": [
+        8383,
+        7425,
+        8273,
+        8654,
+        8496,
+        8461,
+        8387,
+        7912,
+        7622
+      ]
+    },
+    {
+      "name": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "totalTxs": 10,
+      "successfulTxs": 10,
+      "failedTxs": 0,
+      "avgDurationMs": 6278,
+      "minDurationMs": 5410,
+      "maxDurationMs": 7486,
+      "durations": [
+        5435,
+        6098,
+        7486,
+        6718,
+        6055,
+        6441,
+        6497,
+        6779,
+        5410,
+        5863
+      ]
+    },
+    {
+      "name": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "totalTxs": 10,
+      "successfulTxs": 1,
+      "failedTxs": 9,
+      "avgDurationMs": 8843,
+      "minDurationMs": 8843,
+      "maxDurationMs": 8843,
+      "durations": [
+        8843
+      ]
+    },
+    {
+      "name": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "totalTxs": 10,
+      "successfulTxs": 0,
+      "failedTxs": 10,
+      "avgDurationMs": 0,
+      "minDurationMs": 0,
+      "maxDurationMs": 0,
+      "durations": []
+    }
+  ],
+  "ntlReport": {
+    "totalSent": 20,
+    "totalReceived": 1,
+    "missing": [
+      {
+        "noteId": "0x19f525b9fe5518c60e5bbe18bfbd7eb5150cce17a759281fa3d2818369818cdc",
+        "txIndex": 1,
+        "batch": "Delegated / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-13T03:16:00.250Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0x9649f2ab7154c7069c046bcb14c43882abf23713c0a92cade4f2280c24e4d9c6",
+        "txIndex": 2,
+        "batch": "Delegated / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-13T03:16:07.741Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0x194f0bead19831b2ea574603add48f54a272225d7e427d1f2e0eb34dab639fc6",
+        "txIndex": 3,
+        "batch": "Delegated / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-13T03:16:16.015Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0x326ced8ff2418f6a1ae787085e5f0afcd71d1bcb4a455c861f897c606785d498",
+        "txIndex": 4,
+        "batch": "Delegated / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-13T03:16:24.669Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0xc03324527df72adbab17617c48e655b2c0b98de970e1e56ac0aed5076db6d5ae",
+        "txIndex": 5,
+        "batch": "Delegated / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-13T03:16:33.165Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0x0e8ab514cdc4800f76fd8730c26a3ca36c256c20c8a691b7aab4a9b0022988e6",
+        "txIndex": 6,
+        "batch": "Delegated / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-13T03:16:41.626Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0xac92cb776d8291878cc7e4500bd7235eb276c6d7fb1922444d37b15e5ee32234",
+        "txIndex": 7,
+        "batch": "Delegated / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-13T03:16:50.013Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0x21e7a41cc6e831871176b5974d486fabb2a6809fde565e7f31fcd6971668a125",
+        "txIndex": 8,
+        "batch": "Delegated / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-13T03:16:57.926Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0x37aad222097a622a7d55feaa73d9d8db5a1dbc217ade07f5fff475b2ca5475d3",
+        "txIndex": 10,
+        "batch": "Delegated / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-13T03:17:13.812Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0xec3f4f076d745d856854969f68522bcb014abcc254d0813a40623bc0abe17f87",
+        "txIndex": 11,
+        "batch": "Local / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-13T03:17:19.247Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0x68d02a9d6576f7a758a48f185ef6fa5d5aaf4e98aab38685039eb326dfe04b81",
+        "txIndex": 12,
+        "batch": "Local / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-13T03:17:25.345Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0x33bc82c3a9dedcf9d2d8f9d61390d8e03a00de9ee5c9f9cda95c4ce34b67fced",
+        "txIndex": 13,
+        "batch": "Local / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-13T03:17:32.831Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0x11bd1000b0c0bc2f85842814862185c04674fe3c98ab14de5f0f88a9d42f66fc",
+        "txIndex": 14,
+        "batch": "Local / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-13T03:17:39.549Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0xfd1fa9593915abe7177a362e1f7956a94d0761b5841ff8da37d673cfe611c659",
+        "txIndex": 15,
+        "batch": "Local / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-13T03:17:45.604Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0x99432df202789c8fada09c2c78d30c2ecc8dc061ea341d3bfb73b6bbec238f8e",
+        "txIndex": 16,
+        "batch": "Local / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-13T03:17:52.045Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0x94124b2735731c140c6a2dd1abf0aee805faad23aeabaab9345cf6f23d44fa6e",
+        "txIndex": 17,
+        "batch": "Local / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-13T03:17:58.542Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0x448e4e8f77e9f781e161ea9588cb333d11ecbfea18d83046b65f4ca228b0fe07",
+        "txIndex": 18,
+        "batch": "Local / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-13T03:18:05.321Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0x55099ae6fd052a7ba9ce257fc6385eb8ffdd0bb477f7ddc1a2eeacdb98a899c7",
+        "txIndex": 19,
+        "batch": "Local / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-13T03:18:10.731Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0xccfaad6ca00190d5f9b7ace0d312d0dddaadaee568d8e0d02384e18ba9ebc786",
+        "txIndex": 20,
+        "batch": "Local / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-13T03:18:16.594Z",
+        "status": "problem"
+      }
+    ],
+    "delayed": []
+  },
+  "expectedStateNotes": [],
+  "issues": [
+    "Tx #9 (Delegated / Private) failed: miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: RPC error\n  ├─▶ RPC error\n  ├─▶ request to Miden node failed (submit_pr",
+    "Tx #22 (Delegated / Public) failed: miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible ",
+    "Tx #23 (Delegated / Public) failed: miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible ",
+    "Tx #24 (Delegated / Public) failed: miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible ",
+    "Tx #25 (Delegated / Public) failed: miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible ",
+    "Tx #26 (Delegated / Public) failed: miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible ",
+    "Tx #27 (Delegated / Public) failed: miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible ",
+    "Tx #28 (Delegated / Public) failed: miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible ",
+    "Tx #29 (Delegated / Public) failed: miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible ",
+    "Tx #30 (Delegated / Public) failed: miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible ",
+    "Tx #31 (Local / Public) failed: miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible ",
+    "Tx #32 (Local / Public) failed: miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible ",
+    "Tx #33 (Local / Public) failed: miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible ",
+    "Tx #34 (Local / Public) failed: miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible ",
+    "Tx #35 (Local / Public) failed: miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible ",
+    "Tx #36 (Local / Public) failed: miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible ",
+    "Tx #37 (Local / Public) failed: miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible ",
+    "Tx #38 (Local / Public) failed: miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible ",
+    "Tx #39 (Local / Public) failed: miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible ",
+    "Tx #40 (Local / Public) failed: miden-client send failed (exit 1): Error: cli::client_error\n\n  × client error: asset error\n  ├─▶ asset error\n  ╰─▶ subtracting 10000000 from fungible ",
+    "PROBLEM: Note from tx #1 (private) stuck for >20min — 0x19f525b9fe5518c60e5bbe18bfbd7eb5150cce17a759281fa3d2818369818cdc",
+    "PROBLEM: Note from tx #2 (private) stuck for >20min — 0x9649f2ab7154c7069c046bcb14c43882abf23713c0a92cade4f2280c24e4d9c6",
+    "PROBLEM: Note from tx #3 (private) stuck for >20min — 0x194f0bead19831b2ea574603add48f54a272225d7e427d1f2e0eb34dab639fc6",
+    "PROBLEM: Note from tx #4 (private) stuck for >20min — 0x326ced8ff2418f6a1ae787085e5f0afcd71d1bcb4a455c861f897c606785d498",
+    "PROBLEM: Note from tx #5 (private) stuck for >20min — 0xc03324527df72adbab17617c48e655b2c0b98de970e1e56ac0aed5076db6d5ae",
+    "PROBLEM: Note from tx #6 (private) stuck for >20min — 0x0e8ab514cdc4800f76fd8730c26a3ca36c256c20c8a691b7aab4a9b0022988e6",
+    "PROBLEM: Note from tx #7 (private) stuck for >20min — 0xac92cb776d8291878cc7e4500bd7235eb276c6d7fb1922444d37b15e5ee32234",
+    "PROBLEM: Note from tx #8 (private) stuck for >20min — 0x21e7a41cc6e831871176b5974d486fabb2a6809fde565e7f31fcd6971668a125",
+    "PROBLEM: Note from tx #10 (private) stuck for >20min — 0x37aad222097a622a7d55feaa73d9d8db5a1dbc217ade07f5fff475b2ca5475d3",
+    "PROBLEM: Note from tx #11 (private) stuck for >20min — 0xec3f4f076d745d856854969f68522bcb014abcc254d0813a40623bc0abe17f87",
+    "PROBLEM: Note from tx #12 (private) stuck for >20min — 0x68d02a9d6576f7a758a48f185ef6fa5d5aaf4e98aab38685039eb326dfe04b81",
+    "PROBLEM: Note from tx #13 (private) stuck for >20min — 0x33bc82c3a9dedcf9d2d8f9d61390d8e03a00de9ee5c9f9cda95c4ce34b67fced",
+    "PROBLEM: Note from tx #14 (private) stuck for >20min — 0x11bd1000b0c0bc2f85842814862185c04674fe3c98ab14de5f0f88a9d42f66fc",
+    "PROBLEM: Note from tx #15 (private) stuck for >20min — 0xfd1fa9593915abe7177a362e1f7956a94d0761b5841ff8da37d673cfe611c659",
+    "PROBLEM: Note from tx #16 (private) stuck for >20min — 0x99432df202789c8fada09c2c78d30c2ecc8dc061ea341d3bfb73b6bbec238f8e",
+    "PROBLEM: Note from tx #17 (private) stuck for >20min — 0x94124b2735731c140c6a2dd1abf0aee805faad23aeabaab9345cf6f23d44fa6e",
+    "PROBLEM: Note from tx #18 (private) stuck for >20min — 0x448e4e8f77e9f781e161ea9588cb333d11ecbfea18d83046b65f4ca228b0fe07",
+    "PROBLEM: Note from tx #19 (private) stuck for >20min — 0x55099ae6fd052a7ba9ce257fc6385eb8ffdd0bb477f7ddc1a2eeacdb98a899c7",
+    "PROBLEM: Note from tx #20 (private) stuck for >20min — 0xccfaad6ca00190d5f9b7ace0d312d0dddaadaee568d8e0d02384e18ba9ebc786",
+    "NTL: Private note from tx #1 not received — 0x19f525b9fe5518c60e5bbe18bfbd7eb5150cce17a759281fa3d2818369818cdc",
+    "NTL: Private note from tx #2 not received — 0x9649f2ab7154c7069c046bcb14c43882abf23713c0a92cade4f2280c24e4d9c6",
+    "NTL: Private note from tx #3 not received — 0x194f0bead19831b2ea574603add48f54a272225d7e427d1f2e0eb34dab639fc6",
+    "NTL: Private note from tx #4 not received — 0x326ced8ff2418f6a1ae787085e5f0afcd71d1bcb4a455c861f897c606785d498",
+    "NTL: Private note from tx #5 not received — 0xc03324527df72adbab17617c48e655b2c0b98de970e1e56ac0aed5076db6d5ae",
+    "NTL: Private note from tx #6 not received — 0x0e8ab514cdc4800f76fd8730c26a3ca36c256c20c8a691b7aab4a9b0022988e6",
+    "NTL: Private note from tx #7 not received — 0xac92cb776d8291878cc7e4500bd7235eb276c6d7fb1922444d37b15e5ee32234",
+    "NTL: Private note from tx #8 not received — 0x21e7a41cc6e831871176b5974d486fabb2a6809fde565e7f31fcd6971668a125",
+    "NTL: Private note from tx #10 not received — 0x37aad222097a622a7d55feaa73d9d8db5a1dbc217ade07f5fff475b2ca5475d3",
+    "NTL: Private note from tx #11 not received — 0xec3f4f076d745d856854969f68522bcb014abcc254d0813a40623bc0abe17f87",
+    "NTL: Private note from tx #12 not received — 0x68d02a9d6576f7a758a48f185ef6fa5d5aaf4e98aab38685039eb326dfe04b81",
+    "NTL: Private note from tx #13 not received — 0x33bc82c3a9dedcf9d2d8f9d61390d8e03a00de9ee5c9f9cda95c4ce34b67fced",
+    "NTL: Private note from tx #14 not received — 0x11bd1000b0c0bc2f85842814862185c04674fe3c98ab14de5f0f88a9d42f66fc",
+    "NTL: Private note from tx #15 not received — 0xfd1fa9593915abe7177a362e1f7956a94d0761b5841ff8da37d673cfe611c659",
+    "NTL: Private note from tx #16 not received — 0x99432df202789c8fada09c2c78d30c2ecc8dc061ea341d3bfb73b6bbec238f8e",
+    "NTL: Private note from tx #17 not received — 0x94124b2735731c140c6a2dd1abf0aee805faad23aeabaab9345cf6f23d44fa6e",
+    "NTL: Private note from tx #18 not received — 0x448e4e8f77e9f781e161ea9588cb333d11ecbfea18d83046b65f4ca228b0fe07",
+    "NTL: Private note from tx #19 not received — 0x55099ae6fd052a7ba9ce257fc6385eb8ffdd0bb477f7ddc1a2eeacdb98a899c7",
+    "NTL: Private note from tx #20 not received — 0xccfaad6ca00190d5f9b7ace0d312d0dddaadaee568d8e0d02384e18ba9ebc786"
+  ]
+}

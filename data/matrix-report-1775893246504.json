@@ -1,0 +1,1101 @@
+{
+  "startTime": "2026-04-11T07:33:01.530Z",
+  "endTime": "2026-04-11T07:40:46.503Z",
+  "totalDurationMs": 464973,
+  "transactions": [
+    {
+      "index": 1,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "0x84f779e09b9f5897e209bcd3a95f78e0f9927150424c2ca592f5003d672f1aab",
+      "outputNoteId": "0x1bb295258734552ecbeb2414be3f1c930c3854ddda3cd6d5cceadd577ebf7954",
+      "startTime": "2026-04-11T07:33:03.359Z",
+      "endTime": "2026-04-11T07:33:10.297Z",
+      "durationMs": 6938
+    },
+    {
+      "index": 2,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "0xe87184840c52448034a95f75f80490af06b41bf334ab6d0036a4ffa482685913",
+      "outputNoteId": "0xcf1149fb40b3811cccc99d354ec51158941994be814ed4efe7bbd02d517a1285",
+      "startTime": "2026-04-11T07:33:10.311Z",
+      "endTime": "2026-04-11T07:33:17.541Z",
+      "durationMs": 7230
+    },
+    {
+      "index": 3,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "0x24cbbf7908453e2578d38eec30cd2929407f49ac88992cf88cd890f19a2b4ea1",
+      "outputNoteId": "0x8f4f2f76a8cea93b1224efc34b6045ffa5062aef4eeb3c75fd5b68e9a0e056b1",
+      "startTime": "2026-04-11T07:33:17.541Z",
+      "endTime": "2026-04-11T07:33:25.153Z",
+      "durationMs": 7612
+    },
+    {
+      "index": 4,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "0x76ae0b0b71f8960a6d71e6e30be3ac6a1bb40181e1b7883e7b6896714fcbeb98",
+      "outputNoteId": "0x1b181d46f7ab0da7c0a42e4091f934e1e2104df2e804f578f04f804a989c0fa0",
+      "startTime": "2026-04-11T07:33:25.154Z",
+      "endTime": "2026-04-11T07:33:32.202Z",
+      "durationMs": 7048
+    },
+    {
+      "index": 5,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "0x42812de972dcc491ff01746a363a6c33f384cd8fefe249f8bb908941ca6da709",
+      "outputNoteId": "0xca7442c803263eb5ceb23f8e5bf3febffe2d6acbf56fc661704cc72cc1a07a47",
+      "startTime": "2026-04-11T07:33:32.202Z",
+      "endTime": "2026-04-11T07:33:40.483Z",
+      "durationMs": 8281
+    },
+    {
+      "index": 6,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "0x1f90b0b0a57dcaa6085a07e82873e04d5a52e8579d75fcfbe04a280d9bb830b1",
+      "outputNoteId": "0x8a5b6d2aa9b484ee71417fed91c0f5f9c58ff8574ac1a2eeec11cf4ba455f4d7",
+      "startTime": "2026-04-11T07:33:40.484Z",
+      "endTime": "2026-04-11T07:33:47.565Z",
+      "durationMs": 7081
+    },
+    {
+      "index": 7,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "0x2d1d0345ef0ad698d43df7d4bf4f60efe84c9b64a862b30f875705133d7ce4cd",
+      "outputNoteId": "0x3c068be67570d6d47818f858556bcd60b5cd55f0e52376b1ef903425d42c2b1c",
+      "startTime": "2026-04-11T07:33:47.565Z",
+      "endTime": "2026-04-11T07:33:55.146Z",
+      "durationMs": 7581
+    },
+    {
+      "index": 8,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "0x44b5a65ca6dca6d5fe50fd5b346a88ab1c736cc7dbfe49455b64526003a352f9",
+      "outputNoteId": "0xdc2b4d402459d899b74f59c5d1d5c42ba600e4ed62847205e30d85a7922a727f",
+      "startTime": "2026-04-11T07:33:55.147Z",
+      "endTime": "2026-04-11T07:34:02.618Z",
+      "durationMs": 7471
+    },
+    {
+      "index": 9,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "0xd09b54454d121311e15bf62743428f8d0992bdc15283882f7e5f7665c6dd8b97",
+      "outputNoteId": "0x58b721fceeb817f9e5d41566ee223e45938c315eee893278d691eb4d03c89b06",
+      "startTime": "2026-04-11T07:34:02.619Z",
+      "endTime": "2026-04-11T07:34:11.174Z",
+      "durationMs": 8555
+    },
+    {
+      "index": 10,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "0x79c18089b348d4ecbc23083fc501d43a2809af11f95ed5b70554978949c4d691",
+      "outputNoteId": "0xf6446ceac9a996183cb9feb4e34b213aba9b34c51708251aba5b2f9234447cb2",
+      "startTime": "2026-04-11T07:34:11.175Z",
+      "endTime": "2026-04-11T07:34:19.386Z",
+      "durationMs": 8211
+    },
+    {
+      "index": 11,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0xbe2c4b58cc5a35a2d44cae8aaf3108a5f95d0fc26c33636b6cfd0859fd4e529e",
+      "outputNoteId": "0xd58de9dc9d33927fc713e6f9dc5a37a48eef6dc2e4d89cc576e99b30588f9b8c",
+      "startTime": "2026-04-11T07:35:12.758Z",
+      "endTime": "2026-04-11T07:35:18.225Z",
+      "durationMs": 5467
+    },
+    {
+      "index": 12,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0x00cc874fed27c6be917a0c4d13ebfa521f2b4508ae6120841fc1a37242594a75",
+      "outputNoteId": "0x6e62845dad6fd659d5a8a47a58f240c77d5c4666c9d08761d6e9ad7711456326",
+      "startTime": "2026-04-11T07:35:18.225Z",
+      "endTime": "2026-04-11T07:35:23.879Z",
+      "durationMs": 5654
+    },
+    {
+      "index": 13,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0x75d050cb353dbd0d7f4197c3c62cc25e97974b546c6792499bb6982b207bbb0d",
+      "outputNoteId": "0x856ed0caa7a2dc4be221892a78d073bdf3f3b41658c1966b0e3340034641db88",
+      "startTime": "2026-04-11T07:35:23.879Z",
+      "endTime": "2026-04-11T07:35:30.112Z",
+      "durationMs": 6233
+    },
+    {
+      "index": 14,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0x62a452b2d6dff48918d1f887b0b8ba5cccd39f81caddc89250655362756dc06a",
+      "outputNoteId": "0xaa885fc9ee6203a53359b82c1b8c44be35bb2d0e1e7ece3be00cf8c5019b0cbf",
+      "startTime": "2026-04-11T07:35:30.112Z",
+      "endTime": "2026-04-11T07:35:35.757Z",
+      "durationMs": 5645
+    },
+    {
+      "index": 15,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0x174e7fe7eeba128f7a3f1c6153600fd87578bc11f2c79082f40e4fe30ad4ba70",
+      "outputNoteId": "0x605eb980d340dd4e93fcf84cda2df3bb6c1dc6ab9392b6516bdd15d4d955d648",
+      "startTime": "2026-04-11T07:35:35.757Z",
+      "endTime": "2026-04-11T07:35:42.011Z",
+      "durationMs": 6254
+    },
+    {
+      "index": 16,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0x0c1c7920d520fb9c55f6cc44e8444f6e16f3833e4060af4cdd997740051adf9f",
+      "outputNoteId": "0xc4073bb5697ea2c30c92a1dae491f104294e1304db9a2cf8165be5224a7a2efe",
+      "startTime": "2026-04-11T07:35:42.011Z",
+      "endTime": "2026-04-11T07:35:48.677Z",
+      "durationMs": 6666
+    },
+    {
+      "index": 17,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0x8c4c890de3841654de25d95d2d35463ab83cf9a8474d38a45ee0077cc47cdb4f",
+      "outputNoteId": "0xd6676133db99483c680940379a30889795477d276cf9462500fa21b1680a22a9",
+      "startTime": "2026-04-11T07:35:48.677Z",
+      "endTime": "2026-04-11T07:35:55.014Z",
+      "durationMs": 6337
+    },
+    {
+      "index": 18,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0xb0b7e6f96a16b77ccd1e4a3a8c0bece213320395fbb2ef2e02ee606ce5bc3f5e",
+      "outputNoteId": "0xeff346b54b20dab1e6570b0b66d84bb0be1d1d8693a6766ab7e4de9fa4d8f9a4",
+      "startTime": "2026-04-11T07:35:55.015Z",
+      "endTime": "2026-04-11T07:36:01.383Z",
+      "durationMs": 6368
+    },
+    {
+      "index": 19,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0xc7cbb50906c441a142ec33c4fd1bee9e03388bd1d2a3ff57233b84dd7306e556",
+      "outputNoteId": "0x7078fb9145e057742a3fdadc51e9d75880382ff5d2127c49fc8603744e06ab11",
+      "startTime": "2026-04-11T07:36:01.383Z",
+      "endTime": "2026-04-11T07:36:08.667Z",
+      "durationMs": 7284
+    },
+    {
+      "index": 20,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0x75b2016bd17b2266e4be8a8827eec45cab02d53bd40371f019e7debfcb99128c",
+      "outputNoteId": "0x6741bc61e6aebb18173afd74aa0db0bff2340f8eaaf8d16e6665d4ddc46e841b",
+      "startTime": "2026-04-11T07:36:08.667Z",
+      "endTime": "2026-04-11T07:36:14.562Z",
+      "durationMs": 5895
+    },
+    {
+      "index": 21,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "0xcfb6e9345bffe6707596ee69d1dce49d60e385af0402ea6a8ba1d85509ddb763",
+      "outputNoteId": "0x4cb99bea0cb331a8ecb8b33dad2010690f4404382fb3c62a33533540456fdceb",
+      "startTime": "2026-04-11T07:37:06.687Z",
+      "endTime": "2026-04-11T07:37:13.797Z",
+      "durationMs": 7110
+    },
+    {
+      "index": 22,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "0x30ad8dabc1c13bbcfc589c252aeb19ccc98e45db73d92c2e815c2135cfce2ed5",
+      "outputNoteId": "0x769339cbb56f650bdf3ae051c108817e4feaa346d0875db0b7cca1a5624f9a80",
+      "startTime": "2026-04-11T07:37:13.798Z",
+      "endTime": "2026-04-11T07:37:21.099Z",
+      "durationMs": 7301
+    },
+    {
+      "index": 23,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "0x87d0963b9de3727ca8534c3832844015b132a92bce3fd4d2d0b0160343400d78",
+      "outputNoteId": "0xcbf91ee1f4ade6ac4539423cbec9123c599aee290ab55e39cde613621843cccd",
+      "startTime": "2026-04-11T07:37:21.099Z",
+      "endTime": "2026-04-11T07:37:29.256Z",
+      "durationMs": 8157
+    },
+    {
+      "index": 24,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "0xa5dff7ce6b8e55302922e8af388a45c2f3e60cfda3c2377bcd60e9b6b2334703",
+      "outputNoteId": "0xdb4549e42e1b132fc85212d43344e0d8ad57bfc030904120592934f9dd8e646b",
+      "startTime": "2026-04-11T07:37:29.256Z",
+      "endTime": "2026-04-11T07:37:36.944Z",
+      "durationMs": 7688
+    },
+    {
+      "index": 25,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "0x65a12149b2c4eb1dec7dc519f8bd89108c8fb1a4e30a3cd6388cbcbe21701f5a",
+      "outputNoteId": "0x46a59eddd2d435f7c8436b9afa3db2a744a540e1210d7ee3a4b0c473e4b9741b",
+      "startTime": "2026-04-11T07:37:36.944Z",
+      "endTime": "2026-04-11T07:37:45.188Z",
+      "durationMs": 8244
+    },
+    {
+      "index": 26,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "0x5b7d164a872fdfe1bd869a8c4562c3113067687a416872b5cd1a615e008ada1e",
+      "outputNoteId": "0xd91a4c18137337564bdfb4aec25c76b2ed114c48d201a00242c96974f2cd98df",
+      "startTime": "2026-04-11T07:37:45.189Z",
+      "endTime": "2026-04-11T07:37:53.828Z",
+      "durationMs": 8639
+    },
+    {
+      "index": 27,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "0xb9b6be1efc38108c7db66656e2eaa58e83280aba197c5393b15feaa0f736b0d4",
+      "outputNoteId": "0x0970770e086fcfd7920ecbb7dd7cc585e57bf669c716262ddfb85ba82e2f1a17",
+      "startTime": "2026-04-11T07:37:53.828Z",
+      "endTime": "2026-04-11T07:38:02.143Z",
+      "durationMs": 8315
+    },
+    {
+      "index": 28,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "0x209a661ac289667dcbd5a22d71b52ca5dc55aabb6b7fe282edb83946fa8ef9c0",
+      "outputNoteId": "0xecc352855747d0e365ec0b545b69d146401aac7fdba7b28975f4a22b3500cf80",
+      "startTime": "2026-04-11T07:38:02.143Z",
+      "endTime": "2026-04-11T07:38:11.031Z",
+      "durationMs": 8888
+    },
+    {
+      "index": 29,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "0x1bc152f82e7e0b59336368a26b4f434290cb4f4702f9dc72886b39be2e30c86c",
+      "outputNoteId": "0x1007295bb3e3b7727a2633f0482c46739f59780b831e5c24160b1f1f6e6b8939",
+      "startTime": "2026-04-11T07:38:11.032Z",
+      "endTime": "2026-04-11T07:38:19.353Z",
+      "durationMs": 8321
+    },
+    {
+      "index": 30,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "0x515118905edbfcd44ed73e0b2efcded6383e446581d77fe16f5a91e51c9185b6",
+      "outputNoteId": "0x9de545f6afce9af8a3d13afdafe1c92e2b319fa600d5698daa73fd48cd93c990",
+      "startTime": "2026-04-11T07:38:19.353Z",
+      "endTime": "2026-04-11T07:38:29.130Z",
+      "durationMs": 9777
+    },
+    {
+      "index": 31,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "0x38cc66cc03648f9e6c746454231f8ec86412d2361788ef7520d4f3ecb0b0d0d1",
+      "outputNoteId": "0xe5ac3b6615739fc905269b8e9bb70c9ac93d3fd1273a537f05c968ddc70130c2",
+      "startTime": "2026-04-11T07:38:29.131Z",
+      "endTime": "2026-04-11T07:38:35.539Z",
+      "durationMs": 6408
+    },
+    {
+      "index": 32,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "0x33216f6ac3b3c237375f28c45787bc39c4c4d0796d358f97f4fa40c651996c20",
+      "outputNoteId": "0x67ec878c28142027f4f6589bc5fb069371730bd29371af887b7e94a19796ccc4",
+      "startTime": "2026-04-11T07:38:35.540Z",
+      "endTime": "2026-04-11T07:38:41.443Z",
+      "durationMs": 5903
+    },
+    {
+      "index": 33,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "0xa0af25f9dfdfc7e626703d7d587cb141c1591ee8333e2c62c1ae8f2ae67a17c3",
+      "outputNoteId": "0xe699def09c5e58a5ee5d19a04e1d0923f777bfddcfc7faa1f160b54255acb756",
+      "startTime": "2026-04-11T07:38:41.443Z",
+      "endTime": "2026-04-11T07:38:47.251Z",
+      "durationMs": 5808
+    },
+    {
+      "index": 34,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "0x54ec60e8e59fa54d8ed3b15e7c7fbd5829f6ba5112df1589d86865d1deaf171e",
+      "outputNoteId": "0x85d9e28bdf93321c675f23db1c8fe1384488f4da39b039aa827c0bef1dcfc2f0",
+      "startTime": "2026-04-11T07:38:47.251Z",
+      "endTime": "2026-04-11T07:38:53.020Z",
+      "durationMs": 5769
+    },
+    {
+      "index": 35,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "0x5fd254bbecb6f6e2a8af537ff042f24033a01f298240c1a774715edb1e91efa6",
+      "outputNoteId": "0xd946cea323fa0ad1b10741a2f7933e21ce3a6fd7e92388e6582c7aec0931adf6",
+      "startTime": "2026-04-11T07:38:53.020Z",
+      "endTime": "2026-04-11T07:38:58.196Z",
+      "durationMs": 5176
+    },
+    {
+      "index": 36,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "0xf24041190a17351266a3b3c40fc8e3344d8baacd3e731d2f63d3646da57a8117",
+      "outputNoteId": "0xa2d277d6b7e7f0dd16bc4df94a1623fcc1a1964837b18de653163faae2bab557",
+      "startTime": "2026-04-11T07:38:58.197Z",
+      "endTime": "2026-04-11T07:39:04.813Z",
+      "durationMs": 6616
+    },
+    {
+      "index": 37,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "0xf04bd5637efda11500b46a7fc82900539849b5ba3aa60e62baa16a10c9c053a9",
+      "outputNoteId": "0x0fae18cfa3497683537ba3d173b0dc4766f7f80023ed838c38883b14d1c7b826",
+      "startTime": "2026-04-11T07:39:04.814Z",
+      "endTime": "2026-04-11T07:39:11.819Z",
+      "durationMs": 7005
+    },
+    {
+      "index": 38,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "0xb74568e72bcfa983eda1ed1d592e092c12f929d8ac5bf2429d03776f3b382603",
+      "outputNoteId": "0x5f277a967890bf2c3773acda7b37f92bf483d4a5a3febe1473ad072214867740",
+      "startTime": "2026-04-11T07:39:11.820Z",
+      "endTime": "2026-04-11T07:39:18.276Z",
+      "durationMs": 6456
+    },
+    {
+      "index": 39,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "0x5b892dd981f0b2ce0e63c9b0e4317746822cac5e2b655941bb607069076632aa",
+      "outputNoteId": "0x9195a3cc42be733963cdad7de8a9912b10a032f3a8370b5b64fae9a7eab24d1e",
+      "startTime": "2026-04-11T07:39:18.276Z",
+      "endTime": "2026-04-11T07:39:24.746Z",
+      "durationMs": 6470
+    },
+    {
+      "index": 40,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "0x04d0df8a96706e2494f011b03a8b48deee195de68f4a27770621e66d13d195a3",
+      "outputNoteId": "0xf19e3744780fcd0ec9ecd1dec2394773cd01dd1ad1b57893f412a9bbd80e1ea2",
+      "startTime": "2026-04-11T07:39:24.747Z",
+      "endTime": "2026-04-11T07:39:31.189Z",
+      "durationMs": 6442
+    }
+  ],
+  "noteConsumption": [
+    {
+      "noteId": "0x1bb295258734552ecbeb2414be3f1c930c3854ddda3cd6d5cceadd577ebf7954",
+      "txIndex": 1,
+      "batch": "Delegated / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-11T07:33:10.297Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 455606
+    },
+    {
+      "noteId": "0xcf1149fb40b3811cccc99d354ec51158941994be814ed4efe7bbd02d517a1285",
+      "txIndex": 2,
+      "batch": "Delegated / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-11T07:33:17.541Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 448362
+    },
+    {
+      "noteId": "0x8f4f2f76a8cea93b1224efc34b6045ffa5062aef4eeb3c75fd5b68e9a0e056b1",
+      "txIndex": 3,
+      "batch": "Delegated / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-11T07:33:25.153Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 440750
+    },
+    {
+      "noteId": "0x1b181d46f7ab0da7c0a42e4091f934e1e2104df2e804f578f04f804a989c0fa0",
+      "txIndex": 4,
+      "batch": "Delegated / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-11T07:33:32.202Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 433701
+    },
+    {
+      "noteId": "0xca7442c803263eb5ceb23f8e5bf3febffe2d6acbf56fc661704cc72cc1a07a47",
+      "txIndex": 5,
+      "batch": "Delegated / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-11T07:33:40.483Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 425420
+    },
+    {
+      "noteId": "0x8a5b6d2aa9b484ee71417fed91c0f5f9c58ff8574ac1a2eeec11cf4ba455f4d7",
+      "txIndex": 6,
+      "batch": "Delegated / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-11T07:33:47.565Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 418338
+    },
+    {
+      "noteId": "0x3c068be67570d6d47818f858556bcd60b5cd55f0e52376b1ef903425d42c2b1c",
+      "txIndex": 7,
+      "batch": "Delegated / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-11T07:33:55.146Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 410757
+    },
+    {
+      "noteId": "0xdc2b4d402459d899b74f59c5d1d5c42ba600e4ed62847205e30d85a7922a727f",
+      "txIndex": 8,
+      "batch": "Delegated / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-11T07:34:02.618Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 403285
+    },
+    {
+      "noteId": "0x58b721fceeb817f9e5d41566ee223e45938c315eee893278d691eb4d03c89b06",
+      "txIndex": 9,
+      "batch": "Delegated / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-11T07:34:11.174Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 394729
+    },
+    {
+      "noteId": "0xf6446ceac9a996183cb9feb4e34b213aba9b34c51708251aba5b2f9234447cb2",
+      "txIndex": 10,
+      "batch": "Delegated / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-11T07:34:19.386Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 386517
+    },
+    {
+      "noteId": "0xd58de9dc9d33927fc713e6f9dc5a37a48eef6dc2e4d89cc576e99b30588f9b8c",
+      "txIndex": 11,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-11T07:35:18.225Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 327678
+    },
+    {
+      "noteId": "0x6e62845dad6fd659d5a8a47a58f240c77d5c4666c9d08761d6e9ad7711456326",
+      "txIndex": 12,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-11T07:35:23.879Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 322024
+    },
+    {
+      "noteId": "0x856ed0caa7a2dc4be221892a78d073bdf3f3b41658c1966b0e3340034641db88",
+      "txIndex": 13,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-11T07:35:30.112Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 315791
+    },
+    {
+      "noteId": "0xaa885fc9ee6203a53359b82c1b8c44be35bb2d0e1e7ece3be00cf8c5019b0cbf",
+      "txIndex": 14,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-11T07:35:35.757Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 310146
+    },
+    {
+      "noteId": "0x605eb980d340dd4e93fcf84cda2df3bb6c1dc6ab9392b6516bdd15d4d955d648",
+      "txIndex": 15,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-11T07:35:42.011Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 303892
+    },
+    {
+      "noteId": "0xc4073bb5697ea2c30c92a1dae491f104294e1304db9a2cf8165be5224a7a2efe",
+      "txIndex": 16,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-11T07:35:48.677Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 297226
+    },
+    {
+      "noteId": "0xd6676133db99483c680940379a30889795477d276cf9462500fa21b1680a22a9",
+      "txIndex": 17,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-11T07:35:55.014Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 290889
+    },
+    {
+      "noteId": "0xeff346b54b20dab1e6570b0b66d84bb0be1d1d8693a6766ab7e4de9fa4d8f9a4",
+      "txIndex": 18,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-11T07:36:01.383Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 284520
+    },
+    {
+      "noteId": "0x7078fb9145e057742a3fdadc51e9d75880382ff5d2127c49fc8603744e06ab11",
+      "txIndex": 19,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-11T07:36:08.667Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 277236
+    },
+    {
+      "noteId": "0x6741bc61e6aebb18173afd74aa0db0bff2340f8eaaf8d16e6665d4ddc46e841b",
+      "txIndex": 20,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-11T07:36:14.562Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 271341
+    },
+    {
+      "noteId": "0x4cb99bea0cb331a8ecb8b33dad2010690f4404382fb3c62a33533540456fdceb",
+      "txIndex": 21,
+      "batch": "Delegated / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-11T07:37:13.797Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 212106
+    },
+    {
+      "noteId": "0x769339cbb56f650bdf3ae051c108817e4feaa346d0875db0b7cca1a5624f9a80",
+      "txIndex": 22,
+      "batch": "Delegated / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-11T07:37:21.099Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 204804
+    },
+    {
+      "noteId": "0xcbf91ee1f4ade6ac4539423cbec9123c599aee290ab55e39cde613621843cccd",
+      "txIndex": 23,
+      "batch": "Delegated / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-11T07:37:29.256Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 196647
+    },
+    {
+      "noteId": "0xdb4549e42e1b132fc85212d43344e0d8ad57bfc030904120592934f9dd8e646b",
+      "txIndex": 24,
+      "batch": "Delegated / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-11T07:37:36.944Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 188959
+    },
+    {
+      "noteId": "0x46a59eddd2d435f7c8436b9afa3db2a744a540e1210d7ee3a4b0c473e4b9741b",
+      "txIndex": 25,
+      "batch": "Delegated / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-11T07:37:45.188Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 180715
+    },
+    {
+      "noteId": "0xd91a4c18137337564bdfb4aec25c76b2ed114c48d201a00242c96974f2cd98df",
+      "txIndex": 26,
+      "batch": "Delegated / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-11T07:37:53.828Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 172075
+    },
+    {
+      "noteId": "0x0970770e086fcfd7920ecbb7dd7cc585e57bf669c716262ddfb85ba82e2f1a17",
+      "txIndex": 27,
+      "batch": "Delegated / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-11T07:38:02.143Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 163760
+    },
+    {
+      "noteId": "0xecc352855747d0e365ec0b545b69d146401aac7fdba7b28975f4a22b3500cf80",
+      "txIndex": 28,
+      "batch": "Delegated / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-11T07:38:11.031Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 154872
+    },
+    {
+      "noteId": "0x1007295bb3e3b7727a2633f0482c46739f59780b831e5c24160b1f1f6e6b8939",
+      "txIndex": 29,
+      "batch": "Delegated / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-11T07:38:19.353Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 146550
+    },
+    {
+      "noteId": "0x9de545f6afce9af8a3d13afdafe1c92e2b319fa600d5698daa73fd48cd93c990",
+      "txIndex": 30,
+      "batch": "Delegated / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-11T07:38:29.130Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 136773
+    },
+    {
+      "noteId": "0xe5ac3b6615739fc905269b8e9bb70c9ac93d3fd1273a537f05c968ddc70130c2",
+      "txIndex": 31,
+      "batch": "Local / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-11T07:38:35.539Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 130364
+    },
+    {
+      "noteId": "0x67ec878c28142027f4f6589bc5fb069371730bd29371af887b7e94a19796ccc4",
+      "txIndex": 32,
+      "batch": "Local / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-11T07:38:41.443Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 124460
+    },
+    {
+      "noteId": "0xe699def09c5e58a5ee5d19a04e1d0923f777bfddcfc7faa1f160b54255acb756",
+      "txIndex": 33,
+      "batch": "Local / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-11T07:38:47.251Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 118652
+    },
+    {
+      "noteId": "0x85d9e28bdf93321c675f23db1c8fe1384488f4da39b039aa827c0bef1dcfc2f0",
+      "txIndex": 34,
+      "batch": "Local / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-11T07:38:53.020Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 112883
+    },
+    {
+      "noteId": "0xd946cea323fa0ad1b10741a2f7933e21ce3a6fd7e92388e6582c7aec0931adf6",
+      "txIndex": 35,
+      "batch": "Local / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-11T07:38:58.196Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 107707
+    },
+    {
+      "noteId": "0xa2d277d6b7e7f0dd16bc4df94a1623fcc1a1964837b18de653163faae2bab557",
+      "txIndex": 36,
+      "batch": "Local / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-11T07:39:04.813Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 101090
+    },
+    {
+      "noteId": "0x0fae18cfa3497683537ba3d173b0dc4766f7f80023ed838c38883b14d1c7b826",
+      "txIndex": 37,
+      "batch": "Local / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-11T07:39:11.819Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 94084
+    },
+    {
+      "noteId": "0x5f277a967890bf2c3773acda7b37f92bf483d4a5a3febe1473ad072214867740",
+      "txIndex": 38,
+      "batch": "Local / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-11T07:39:18.276Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 87627
+    },
+    {
+      "noteId": "0x9195a3cc42be733963cdad7de8a9912b10a032f3a8370b5b64fae9a7eab24d1e",
+      "txIndex": 39,
+      "batch": "Local / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-11T07:39:24.746Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 81157
+    },
+    {
+      "noteId": "0xf19e3744780fcd0ec9ecd1dec2394773cd01dd1ad1b57893f412a9bbd80e1ea2",
+      "txIndex": 40,
+      "batch": "Local / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-11T07:39:31.189Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-11T07:40:45.903Z",
+      "consumptionMs": 74714
+    }
+  ],
+  "batchSummaries": [
+    {
+      "name": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "totalTxs": 10,
+      "successfulTxs": 10,
+      "failedTxs": 0,
+      "avgDurationMs": 7601,
+      "minDurationMs": 6938,
+      "maxDurationMs": 8555,
+      "durations": [
+        6938,
+        7230,
+        7612,
+        7048,
+        8281,
+        7081,
+        7581,
+        7471,
+        8555,
+        8211
+      ]
+    },
+    {
+      "name": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "totalTxs": 10,
+      "successfulTxs": 10,
+      "failedTxs": 0,
+      "avgDurationMs": 6180,
+      "minDurationMs": 5467,
+      "maxDurationMs": 7284,
+      "durations": [
+        5467,
+        5654,
+        6233,
+        5645,
+        6254,
+        6666,
+        6337,
+        6368,
+        7284,
+        5895
+      ]
+    },
+    {
+      "name": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "totalTxs": 10,
+      "successfulTxs": 10,
+      "failedTxs": 0,
+      "avgDurationMs": 8244,
+      "minDurationMs": 7110,
+      "maxDurationMs": 9777,
+      "durations": [
+        7110,
+        7301,
+        8157,
+        7688,
+        8244,
+        8639,
+        8315,
+        8888,
+        8321,
+        9777
+      ]
+    },
+    {
+      "name": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "totalTxs": 10,
+      "successfulTxs": 10,
+      "failedTxs": 0,
+      "avgDurationMs": 6205,
+      "minDurationMs": 5176,
+      "maxDurationMs": 7005,
+      "durations": [
+        6408,
+        5903,
+        5808,
+        5769,
+        5176,
+        6616,
+        7005,
+        6456,
+        6470,
+        6442
+      ]
+    }
+  ],
+  "ntlReport": {
+    "totalSent": 40,
+    "totalReceived": 40,
+    "missing": [],
+    "delayed": [
+      {
+        "noteId": "0x1bb295258734552ecbeb2414be3f1c930c3854ddda3cd6d5cceadd577ebf7954",
+        "txIndex": 1,
+        "batch": "Delegated / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-11T07:33:10.297Z",
+        "status": "consumed",
+        "consumedAt": "2026-04-11T07:40:45.903Z",
+        "consumptionMs": 455606
+      },
+      {
+        "noteId": "0xcf1149fb40b3811cccc99d354ec51158941994be814ed4efe7bbd02d517a1285",
+        "txIndex": 2,
+        "batch": "Delegated / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-11T07:33:17.541Z",
+        "status": "consumed",
+        "consumedAt": "2026-04-11T07:40:45.903Z",
+        "consumptionMs": 448362
+      },
+      {
+        "noteId": "0x8f4f2f76a8cea93b1224efc34b6045ffa5062aef4eeb3c75fd5b68e9a0e056b1",
+        "txIndex": 3,
+        "batch": "Delegated / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-11T07:33:25.153Z",
+        "status": "consumed",
+        "consumedAt": "2026-04-11T07:40:45.903Z",
+        "consumptionMs": 440750
+      },
+      {
+        "noteId": "0x1b181d46f7ab0da7c0a42e4091f934e1e2104df2e804f578f04f804a989c0fa0",
+        "txIndex": 4,
+        "batch": "Delegated / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-11T07:33:32.202Z",
+        "status": "consumed",
+        "consumedAt": "2026-04-11T07:40:45.903Z",
+        "consumptionMs": 433701
+      },
+      {
+        "noteId": "0xca7442c803263eb5ceb23f8e5bf3febffe2d6acbf56fc661704cc72cc1a07a47",
+        "txIndex": 5,
+        "batch": "Delegated / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-11T07:33:40.483Z",
+        "status": "consumed",
+        "consumedAt": "2026-04-11T07:40:45.903Z",
+        "consumptionMs": 425420
+      },
+      {
+        "noteId": "0x8a5b6d2aa9b484ee71417fed91c0f5f9c58ff8574ac1a2eeec11cf4ba455f4d7",
+        "txIndex": 6,
+        "batch": "Delegated / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-11T07:33:47.565Z",
+        "status": "consumed",
+        "consumedAt": "2026-04-11T07:40:45.903Z",
+        "consumptionMs": 418338
+      },
+      {
+        "noteId": "0x3c068be67570d6d47818f858556bcd60b5cd55f0e52376b1ef903425d42c2b1c",
+        "txIndex": 7,
+        "batch": "Delegated / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-11T07:33:55.146Z",
+        "status": "consumed",
+        "consumedAt": "2026-04-11T07:40:45.903Z",
+        "consumptionMs": 410757
+      },
+      {
+        "noteId": "0xdc2b4d402459d899b74f59c5d1d5c42ba600e4ed62847205e30d85a7922a727f",
+        "txIndex": 8,
+        "batch": "Delegated / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-11T07:34:02.618Z",
+        "status": "consumed",
+        "consumedAt": "2026-04-11T07:40:45.903Z",
+        "consumptionMs": 403285
+      },
+      {
+        "noteId": "0x58b721fceeb817f9e5d41566ee223e45938c315eee893278d691eb4d03c89b06",
+        "txIndex": 9,
+        "batch": "Delegated / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-11T07:34:11.174Z",
+        "status": "consumed",
+        "consumedAt": "2026-04-11T07:40:45.903Z",
+        "consumptionMs": 394729
+      },
+      {
+        "noteId": "0xf6446ceac9a996183cb9feb4e34b213aba9b34c51708251aba5b2f9234447cb2",
+        "txIndex": 10,
+        "batch": "Delegated / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-11T07:34:19.386Z",
+        "status": "consumed",
+        "consumedAt": "2026-04-11T07:40:45.903Z",
+        "consumptionMs": 386517
+      },
+      {
+        "noteId": "0xd58de9dc9d33927fc713e6f9dc5a37a48eef6dc2e4d89cc576e99b30588f9b8c",
+        "txIndex": 11,
+        "batch": "Local / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-11T07:35:18.225Z",
+        "status": "consumed",
+        "consumedAt": "2026-04-11T07:40:45.903Z",
+        "consumptionMs": 327678
+      },
+      {
+        "noteId": "0x6e62845dad6fd659d5a8a47a58f240c77d5c4666c9d08761d6e9ad7711456326",
+        "txIndex": 12,
+        "batch": "Local / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-11T07:35:23.879Z",
+        "status": "consumed",
+        "consumedAt": "2026-04-11T07:40:45.903Z",
+        "consumptionMs": 322024
+      },
+      {
+        "noteId": "0x856ed0caa7a2dc4be221892a78d073bdf3f3b41658c1966b0e3340034641db88",
+        "txIndex": 13,
+        "batch": "Local / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-11T07:35:30.112Z",
+        "status": "consumed",
+        "consumedAt": "2026-04-11T07:40:45.903Z",
+        "consumptionMs": 315791
+      },
+      {
+        "noteId": "0xaa885fc9ee6203a53359b82c1b8c44be35bb2d0e1e7ece3be00cf8c5019b0cbf",
+        "txIndex": 14,
+        "batch": "Local / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-11T07:35:35.757Z",
+        "status": "consumed",
+        "consumedAt": "2026-04-11T07:40:45.903Z",
+        "consumptionMs": 310146
+      },
+      {
+        "noteId": "0x605eb980d340dd4e93fcf84cda2df3bb6c1dc6ab9392b6516bdd15d4d955d648",
+        "txIndex": 15,
+        "batch": "Local / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-11T07:35:42.011Z",
+        "status": "consumed",
+        "consumedAt": "2026-04-11T07:40:45.903Z",
+        "consumptionMs": 303892
+      }
+    ]
+  },
+  "issues": []
+}

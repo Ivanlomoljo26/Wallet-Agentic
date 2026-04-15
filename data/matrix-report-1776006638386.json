@@ -1,0 +1,1113 @@
+{
+  "startTime": "2026-04-12T14:47:55.925Z",
+  "endTime": "2026-04-12T15:10:38.376Z",
+  "totalDurationMs": 1362451,
+  "transactions": [
+    {
+      "index": 1,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "0x6cbd01f434ead3be84e95809eae8a8ce83589decbd284bc60bc1cac8fbec8a56",
+      "outputNoteId": "0xefdfda31507c2e9092afccd2385c0de734614e73afc42988bb45b9f67bbadeba",
+      "startTime": "2026-04-12T14:47:57.766Z",
+      "endTime": "2026-04-12T14:48:06.242Z",
+      "durationMs": 8476
+    },
+    {
+      "index": 2,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "0xb424a67dd384b370d4ce367ff358edebd9a9bf868737922b6f27a853afd4deb2",
+      "outputNoteId": "0x9ef1291290b1d41bc6b9a451ccbb07282634efb96b7c28a63e557edcf2bf2b01",
+      "startTime": "2026-04-12T14:48:06.255Z",
+      "endTime": "2026-04-12T14:48:15.088Z",
+      "durationMs": 8833
+    },
+    {
+      "index": 3,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "0x48a8393a38be2c2d2c040363289eee16aa4112494a326e4f77157967009ed21f",
+      "outputNoteId": "0x9cc780713f2fe7c69aece621e55cb06e1aecaba9a949b204dd3c3436f4e8a11f",
+      "startTime": "2026-04-12T14:48:15.088Z",
+      "endTime": "2026-04-12T14:48:23.517Z",
+      "durationMs": 8429
+    },
+    {
+      "index": 4,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "0xa062464169c5c0b7a0bfcfd71e92a41d1adace1c5f362aef43b5df9f1c5c0afd",
+      "outputNoteId": "0xdc8585a2b145125e60e097831c56a705cf05f7a1dec7a9ef8e4c2dcdd035d2a6",
+      "startTime": "2026-04-12T14:48:23.517Z",
+      "endTime": "2026-04-12T14:48:32.882Z",
+      "durationMs": 9365
+    },
+    {
+      "index": 5,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "0x8009c230607d0557d157d8826e15530cdca3457dca0b7b7e73e5aff312e509b1",
+      "outputNoteId": "0x109c4737a40f5c1a0b721ed97fd213c7d7ff5cc3b26faa4b30e42e3bad5542dd",
+      "startTime": "2026-04-12T14:48:32.882Z",
+      "endTime": "2026-04-12T14:48:41.726Z",
+      "durationMs": 8844
+    },
+    {
+      "index": 6,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "0xcf5dc5ddabb8e22acf333b4d03235a4a1489b11d77889eb2c0718bd521bd642c",
+      "outputNoteId": "0x85e6edc99219a8f15d70bb623423c066476d5ba5a2ae79ed1fd74fb2393c1fd1",
+      "startTime": "2026-04-12T14:48:41.726Z",
+      "endTime": "2026-04-12T14:48:49.539Z",
+      "durationMs": 7813
+    },
+    {
+      "index": 7,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "0x83a1a7c597d97fb73f5b10e7bbb7587ff4cd649b7c58e0a3aff143af518b2c17",
+      "outputNoteId": "0x8549de398b4858e873a3c834785320de644e911939c40caf777ec76fb66278ec",
+      "startTime": "2026-04-12T14:48:49.540Z",
+      "endTime": "2026-04-12T14:48:58.154Z",
+      "durationMs": 8614
+    },
+    {
+      "index": 8,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "0x64882fd7670a3c5f22c9cb2db80309e525a187272ac19ee33cdac881968b7a14",
+      "outputNoteId": "0xec26741ad690ad207129130ca2161a0968fda0353d9c812bb34211031261609e",
+      "startTime": "2026-04-12T14:48:58.154Z",
+      "endTime": "2026-04-12T14:49:06.336Z",
+      "durationMs": 8182
+    },
+    {
+      "index": 9,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "0x616ca4d30ab56f8376b0676bcb445bd414ad62ea66e307a40ac42765c3a9e4b5",
+      "outputNoteId": "0x3fd645be6e33a1c8a707a459e32a6a4ba3ec0f61b5ac4e9f30f56618a9e644c6",
+      "startTime": "2026-04-12T14:49:06.337Z",
+      "endTime": "2026-04-12T14:49:14.961Z",
+      "durationMs": 8624
+    },
+    {
+      "index": 10,
+      "batch": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "transactionId": "0xf7764ac128475c85d29ade95ff25b105dd45d7aafdc8d4ee9f9869d4783134f7",
+      "outputNoteId": "0x7e154748944fbf7a0b700a97687ad6aa65febb89d474fc31a06dc566cf59de3f",
+      "startTime": "2026-04-12T14:49:14.961Z",
+      "endTime": "2026-04-12T14:49:22.219Z",
+      "durationMs": 7258
+    },
+    {
+      "index": 11,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0x567ea1bf1d0da247d473b616fc34f4491be88abb5d2e18e68e5a61ac16f10f82",
+      "outputNoteId": "0x8acdd07ed822f85ec0c312ef94e5d0c8c89e1bdef842c5a7fc140df63cbd6ef3",
+      "startTime": "2026-04-12T14:49:22.219Z",
+      "endTime": "2026-04-12T14:49:29.175Z",
+      "durationMs": 6956
+    },
+    {
+      "index": 12,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0x7d7956bda2f23816d62d65980d1cd23bc1f7987c4644897aa2b0ea1ff6df62e8",
+      "outputNoteId": "0x5404e8bfca2448a8fbc0237f0ed5af2e4d22868a1e864a56324e46700a71c55e",
+      "startTime": "2026-04-12T14:49:29.175Z",
+      "endTime": "2026-04-12T14:49:35.966Z",
+      "durationMs": 6791
+    },
+    {
+      "index": 13,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0xe51a9f9f253787174644e3bd2f35e0d19f828ae767bc5501e627e225d8394a3f",
+      "outputNoteId": "0xcc712eedfd7f65926fa1f3644299cdce61e420dbd997be1ece8aed745ae33a1b",
+      "startTime": "2026-04-12T14:49:35.966Z",
+      "endTime": "2026-04-12T14:49:42.859Z",
+      "durationMs": 6893
+    },
+    {
+      "index": 14,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0x4e1f295056d21b104983ab8de24ffb43ba89219ed1c2089525d1cca6ec909c01",
+      "outputNoteId": "0xe7aab4df8a5feaf158f43c397247d2bc6dbbd9aad932e83f8b879d976eec02e8",
+      "startTime": "2026-04-12T14:49:42.859Z",
+      "endTime": "2026-04-12T14:49:49.386Z",
+      "durationMs": 6527
+    },
+    {
+      "index": 15,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0x30b2a5b2229155225b06d938ca7500ed8d6cb6a4d29f68e14528bc5166b75a92",
+      "outputNoteId": "0x2d5f5fc9f475f13ddc2685d7114b094f72760b073fa03cce3b465130419206d2",
+      "startTime": "2026-04-12T14:49:49.386Z",
+      "endTime": "2026-04-12T14:49:56.139Z",
+      "durationMs": 6753
+    },
+    {
+      "index": 16,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0xf4d364c1cae4a87dd1a7f350f2f6102fd72d945bf95ef6060367a847b21c0664",
+      "outputNoteId": "0xd74649cced667535b4c25f5d7d011291baf8dcea24131ca3f085743d7a43a490",
+      "startTime": "2026-04-12T14:49:56.139Z",
+      "endTime": "2026-04-12T14:50:02.892Z",
+      "durationMs": 6753
+    },
+    {
+      "index": 17,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0xeaa1a68940391dbe716fa77501a9a31774c536710488dd87cda25c922d5cef13",
+      "outputNoteId": "0x0fe43a590960f52a35040ed4f652d6713058dda090e5c3c083da55f2ef77f9b9",
+      "startTime": "2026-04-12T14:50:02.892Z",
+      "endTime": "2026-04-12T14:50:09.324Z",
+      "durationMs": 6432
+    },
+    {
+      "index": 18,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0xfcfbeb865cb0e5aa34df2b564f871f68bd0a25bfed37ed9d913e5e584d1f3333",
+      "outputNoteId": "0x8a0d28a61b90265eee0f734dcf55085861ebfd4c46bc573dcf534c6a503f03b3",
+      "startTime": "2026-04-12T14:50:09.324Z",
+      "endTime": "2026-04-12T14:50:15.014Z",
+      "durationMs": 5690
+    },
+    {
+      "index": 19,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0xdee2c4d3c3e4aefe5538acab969f754d87bf3487ec415dc28cd846953b5ee155",
+      "outputNoteId": "0x7ba5b065b5aa3a8694b8adbf50c65c8cb8719d972cf0a7a134d0346ff852aefa",
+      "startTime": "2026-04-12T14:50:15.014Z",
+      "endTime": "2026-04-12T14:50:21.111Z",
+      "durationMs": 6097
+    },
+    {
+      "index": 20,
+      "batch": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "transactionId": "0xc1351fe6b337d7db247f5d4e3cf24cec39cc9c07350cdb52296d19379318bad7",
+      "outputNoteId": "0x99a82615b61572ebfb7a00512254ef2594e200a9c5ee475552d3ec955c87366c",
+      "startTime": "2026-04-12T14:50:21.112Z",
+      "endTime": "2026-04-12T14:50:27.064Z",
+      "durationMs": 5952
+    },
+    {
+      "index": 21,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "0x569e9dd2c9618a7031b33ead763475b5edefbf435090f5ab39dd6d1c3157f4f9",
+      "outputNoteId": "0xaf4b9781e69612bba17635b51d4f633864aec4be8bdcefb9a8b7e03e767b4576",
+      "startTime": "2026-04-12T14:50:27.064Z",
+      "endTime": "2026-04-12T14:50:35.221Z",
+      "durationMs": 8157
+    },
+    {
+      "index": 22,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "0x8011c0e552afd39918731a12dbe48007eb649a533c6adca71b67b897942ba85d",
+      "outputNoteId": "0xc97e82bd9f3f9504c163869433e84688124427d087080c985b64fc83ca60f7e9",
+      "startTime": "2026-04-12T14:50:35.221Z",
+      "endTime": "2026-04-12T14:50:43.734Z",
+      "durationMs": 8513
+    },
+    {
+      "index": 23,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "0x1d0fa9d0acfa112dbec6715dab6a68e6987fe64abe3300df81fee5ed3bf5ad73",
+      "outputNoteId": "0xeb68d8c5e972eb89ce2013a80ed9cda4b313401faa75f3c46ead4f161511eabc",
+      "startTime": "2026-04-12T14:50:43.734Z",
+      "endTime": "2026-04-12T14:50:52.280Z",
+      "durationMs": 8546
+    },
+    {
+      "index": 24,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "0xef336f98ebd487e838ab32702298391b253b4159fbfd402a75f6fc2c4b50bc55",
+      "outputNoteId": "0xa52a2c23ee784e61d83d720e6c97b4741009fe038da6bb4fbba25eb091d766fe",
+      "startTime": "2026-04-12T14:50:52.280Z",
+      "endTime": "2026-04-12T14:51:01.130Z",
+      "durationMs": 8850
+    },
+    {
+      "index": 25,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "0x1c8f9f214fb726790b856b91667f3d48b344d0211b3ceaacdde181c1a46b1fdb",
+      "outputNoteId": "0x09967408ede38016dd1027aa18edac8a744c894f972e4b74c7ab4509a5643c75",
+      "startTime": "2026-04-12T14:51:01.130Z",
+      "endTime": "2026-04-12T14:51:09.232Z",
+      "durationMs": 8102
+    },
+    {
+      "index": 26,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "0x5f2bea62cc977ec889c02d1fe8b3c852269a6146f29bf84f8c687d2dfcbb8079",
+      "outputNoteId": "0xfc3963fba29b3b2739d3b6b279da0f4753aae8a734340530fc2727081f7f1031",
+      "startTime": "2026-04-12T14:51:09.232Z",
+      "endTime": "2026-04-12T14:51:17.864Z",
+      "durationMs": 8632
+    },
+    {
+      "index": 27,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "0xd8548aaf24e94dedad8c927cda8f48512a776120da0aef8644642d75563d910c",
+      "outputNoteId": "0x1202361e7d0d93b104ce3562e064e78489d467aa3c050be1567e23e1dcdeaee4",
+      "startTime": "2026-04-12T14:51:17.864Z",
+      "endTime": "2026-04-12T14:51:25.122Z",
+      "durationMs": 7258
+    },
+    {
+      "index": 28,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "0xb2da0c42346e4dac4c2cfce639486cd68d07080cfb3a0ef9637e200b52daae8b",
+      "outputNoteId": "0xd8f5e66c5d2182d04da49cb82c184c99530ca3ade02d06281826302aa8916ef9",
+      "startTime": "2026-04-12T14:51:25.122Z",
+      "endTime": "2026-04-12T14:51:33.860Z",
+      "durationMs": 8738
+    },
+    {
+      "index": 29,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "0x570cce29015dfcc69a23fa62f0fe9067443fa3b8a253a26b1ffba49f96de92ce",
+      "outputNoteId": "0x011963bc4d2fdd7ea55000feed069677bf6f3ade6dc4baec5b5c4c5f302fa554",
+      "startTime": "2026-04-12T14:51:33.860Z",
+      "endTime": "2026-04-12T14:51:42.572Z",
+      "durationMs": 8712
+    },
+    {
+      "index": 30,
+      "batch": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "transactionId": "0x45c5b3474b2869924c8c67c01136c661f085b78ead6c4d281babc32500b611a1",
+      "outputNoteId": "0xc51fc429d9c750fa6afae408ceb42dfe59ddfe3fed36e815f4b5dd3d80d3edc7",
+      "startTime": "2026-04-12T14:51:42.573Z",
+      "endTime": "2026-04-12T14:51:51.137Z",
+      "durationMs": 8564
+    },
+    {
+      "index": 31,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "0xc70ef0d7e3f4831d9a118d961b912012e9ca2d15b534240a4ade31b55a3713e0",
+      "outputNoteId": "0x88bbc1b1ccdbc19b99232d9b5cb583fc496c7fb1df33a21c16e7239e5b11f629",
+      "startTime": "2026-04-12T14:51:51.138Z",
+      "endTime": "2026-04-12T14:51:57.289Z",
+      "durationMs": 6151
+    },
+    {
+      "index": 32,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "0x32edca77403233a6866c81fb6a8353c7a4ba50689aeca8d2eb5165521c04dc9c",
+      "outputNoteId": "0x05165b1e99f55d1a1d744972323a3a370f41313758dc23464a3666cadbd0e202",
+      "startTime": "2026-04-12T14:51:57.290Z",
+      "endTime": "2026-04-12T14:52:04.029Z",
+      "durationMs": 6739
+    },
+    {
+      "index": 33,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "0x072f90b0abc3ad7ca9e19b892128619b095c0eabbde45f0b1e2afe227eaec5fe",
+      "outputNoteId": "0x32301df8b419a36ffda224b0970c434dac329ad99d0c1eefde12538217aa4780",
+      "startTime": "2026-04-12T14:52:04.030Z",
+      "endTime": "2026-04-12T14:52:09.713Z",
+      "durationMs": 5683
+    },
+    {
+      "index": 34,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "0xca0a2302bb026e57236483c4642d95d70115918247fb61b71b70d298ddaed272",
+      "outputNoteId": "0x8e2e2702a44b5114af991d3146b92519df4ab82ca10a1191c87e729102b4e476",
+      "startTime": "2026-04-12T14:52:09.713Z",
+      "endTime": "2026-04-12T14:52:15.773Z",
+      "durationMs": 6060
+    },
+    {
+      "index": 35,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "0x070e14137cd8acabfa2e31ce4cf9f8b1cd942554e88964d11eecf90cf6708cef",
+      "outputNoteId": "0xc82e319b7a3ea3348381c36bb2dd29357d1d8e0cd887f0ef94e1470cfc7c4d4d",
+      "startTime": "2026-04-12T14:52:15.774Z",
+      "endTime": "2026-04-12T14:52:21.725Z",
+      "durationMs": 5951
+    },
+    {
+      "index": 36,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "0x93a177eef4ce6bac368ccce7efb795ca1ba8132dd53e633fc3f306c609e76697",
+      "outputNoteId": "0xaaab06cbd87e7025b2c5ba028fc2c5ace9020e356dd5489356a24ebbdcc84e20",
+      "startTime": "2026-04-12T14:52:21.725Z",
+      "endTime": "2026-04-12T14:52:28.065Z",
+      "durationMs": 6340
+    },
+    {
+      "index": 37,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "0xe1392b7c9dab06a808d0116b28e4c152ffd414be6fc502614548720e124fe4ac",
+      "outputNoteId": "0xaee46a19ae05e77f36c2ae913f63dd1efb17169c3e7520aafa99f2ac43952293",
+      "startTime": "2026-04-12T14:52:28.065Z",
+      "endTime": "2026-04-12T14:52:33.755Z",
+      "durationMs": 5690
+    },
+    {
+      "index": 38,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "0x731e05b4528c89caa1e0871a875e5b294589ae280a1d94c92bd2b74123f533f8",
+      "outputNoteId": "0x5292ddb53c6a9bd4b64b0dbc7279a934fa7440e81177a125b9b62063d845811a",
+      "startTime": "2026-04-12T14:52:33.755Z",
+      "endTime": "2026-04-12T14:52:40.180Z",
+      "durationMs": 6425
+    },
+    {
+      "index": 39,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "0x7959b0e8bbdcfa387d451e1b487a76a9645e2875328d2f31c2a26c8e4da52e0e",
+      "outputNoteId": "0xc9a8398c2eed9586aa80d41d7049dd3dd914a708607641585c2741375eb4cf24",
+      "startTime": "2026-04-12T14:52:40.180Z",
+      "endTime": "2026-04-12T14:52:46.785Z",
+      "durationMs": 6605
+    },
+    {
+      "index": 40,
+      "batch": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "transactionId": "0xd6ca9fce4e023c6c134fb02f12b26d22924990b71e32905c7bb379b932672cee",
+      "outputNoteId": "0x87a51a1ddb476c92ceaeecdb8905d8f58668c9178acbaeaf4c3e70c679ca49b5",
+      "startTime": "2026-04-12T14:52:46.785Z",
+      "endTime": "2026-04-12T14:52:53.499Z",
+      "durationMs": 6714
+    }
+  ],
+  "noteConsumption": [
+    {
+      "noteId": "0xefdfda31507c2e9092afccd2385c0de734614e73afc42988bb45b9f67bbadeba",
+      "txIndex": 1,
+      "batch": "Delegated / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-12T14:48:06.242Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0x9ef1291290b1d41bc6b9a451ccbb07282634efb96b7c28a63e557edcf2bf2b01",
+      "txIndex": 2,
+      "batch": "Delegated / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-12T14:48:15.088Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0x9cc780713f2fe7c69aece621e55cb06e1aecaba9a949b204dd3c3436f4e8a11f",
+      "txIndex": 3,
+      "batch": "Delegated / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-12T14:48:23.517Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0xdc8585a2b145125e60e097831c56a705cf05f7a1dec7a9ef8e4c2dcdd035d2a6",
+      "txIndex": 4,
+      "batch": "Delegated / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-12T14:48:32.882Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0x109c4737a40f5c1a0b721ed97fd213c7d7ff5cc3b26faa4b30e42e3bad5542dd",
+      "txIndex": 5,
+      "batch": "Delegated / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-12T14:48:41.726Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0x85e6edc99219a8f15d70bb623423c066476d5ba5a2ae79ed1fd74fb2393c1fd1",
+      "txIndex": 6,
+      "batch": "Delegated / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-12T14:48:49.539Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0x8549de398b4858e873a3c834785320de644e911939c40caf777ec76fb66278ec",
+      "txIndex": 7,
+      "batch": "Delegated / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-12T14:48:58.154Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0xec26741ad690ad207129130ca2161a0968fda0353d9c812bb34211031261609e",
+      "txIndex": 8,
+      "batch": "Delegated / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-12T14:49:06.336Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0x3fd645be6e33a1c8a707a459e32a6a4ba3ec0f61b5ac4e9f30f56618a9e644c6",
+      "txIndex": 9,
+      "batch": "Delegated / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-12T14:49:14.961Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0x7e154748944fbf7a0b700a97687ad6aa65febb89d474fc31a06dc566cf59de3f",
+      "txIndex": 10,
+      "batch": "Delegated / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-12T14:49:22.219Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0x8acdd07ed822f85ec0c312ef94e5d0c8c89e1bdef842c5a7fc140df63cbd6ef3",
+      "txIndex": 11,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-12T14:49:29.175Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0x5404e8bfca2448a8fbc0237f0ed5af2e4d22868a1e864a56324e46700a71c55e",
+      "txIndex": 12,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-12T14:49:35.966Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0xcc712eedfd7f65926fa1f3644299cdce61e420dbd997be1ece8aed745ae33a1b",
+      "txIndex": 13,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-12T14:49:42.859Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0xe7aab4df8a5feaf158f43c397247d2bc6dbbd9aad932e83f8b879d976eec02e8",
+      "txIndex": 14,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-12T14:49:49.386Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0x2d5f5fc9f475f13ddc2685d7114b094f72760b073fa03cce3b465130419206d2",
+      "txIndex": 15,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-12T14:49:56.139Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0xd74649cced667535b4c25f5d7d011291baf8dcea24131ca3f085743d7a43a490",
+      "txIndex": 16,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-12T14:50:02.892Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0x0fe43a590960f52a35040ed4f652d6713058dda090e5c3c083da55f2ef77f9b9",
+      "txIndex": 17,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-12T14:50:09.324Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0x8a0d28a61b90265eee0f734dcf55085861ebfd4c46bc573dcf534c6a503f03b3",
+      "txIndex": 18,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-12T14:50:15.014Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0x7ba5b065b5aa3a8694b8adbf50c65c8cb8719d972cf0a7a134d0346ff852aefa",
+      "txIndex": 19,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-12T14:50:21.111Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0x99a82615b61572ebfb7a00512254ef2594e200a9c5ee475552d3ec955c87366c",
+      "txIndex": 20,
+      "batch": "Local / Private",
+      "noteType": "private",
+      "sentAt": "2026-04-12T14:50:27.064Z",
+      "status": "problem"
+    },
+    {
+      "noteId": "0xaf4b9781e69612bba17635b51d4f633864aec4be8bdcefb9a8b7e03e767b4576",
+      "txIndex": 21,
+      "batch": "Delegated / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-12T14:50:35.221Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-12T14:53:48.044Z",
+      "consumptionMs": 192823
+    },
+    {
+      "noteId": "0xc97e82bd9f3f9504c163869433e84688124427d087080c985b64fc83ca60f7e9",
+      "txIndex": 22,
+      "batch": "Delegated / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-12T14:50:43.734Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-12T14:53:48.044Z",
+      "consumptionMs": 184310
+    },
+    {
+      "noteId": "0xeb68d8c5e972eb89ce2013a80ed9cda4b313401faa75f3c46ead4f161511eabc",
+      "txIndex": 23,
+      "batch": "Delegated / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-12T14:50:52.280Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-12T14:53:48.044Z",
+      "consumptionMs": 175764
+    },
+    {
+      "noteId": "0xa52a2c23ee784e61d83d720e6c97b4741009fe038da6bb4fbba25eb091d766fe",
+      "txIndex": 24,
+      "batch": "Delegated / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-12T14:51:01.130Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-12T14:53:48.044Z",
+      "consumptionMs": 166914
+    },
+    {
+      "noteId": "0x09967408ede38016dd1027aa18edac8a744c894f972e4b74c7ab4509a5643c75",
+      "txIndex": 25,
+      "batch": "Delegated / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-12T14:51:09.232Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-12T14:53:48.044Z",
+      "consumptionMs": 158812
+    },
+    {
+      "noteId": "0xfc3963fba29b3b2739d3b6b279da0f4753aae8a734340530fc2727081f7f1031",
+      "txIndex": 26,
+      "batch": "Delegated / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-12T14:51:17.864Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-12T14:53:48.044Z",
+      "consumptionMs": 150180
+    },
+    {
+      "noteId": "0x1202361e7d0d93b104ce3562e064e78489d467aa3c050be1567e23e1dcdeaee4",
+      "txIndex": 27,
+      "batch": "Delegated / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-12T14:51:25.122Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-12T14:53:48.044Z",
+      "consumptionMs": 142922
+    },
+    {
+      "noteId": "0xd8f5e66c5d2182d04da49cb82c184c99530ca3ade02d06281826302aa8916ef9",
+      "txIndex": 28,
+      "batch": "Delegated / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-12T14:51:33.860Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-12T14:53:48.044Z",
+      "consumptionMs": 134184
+    },
+    {
+      "noteId": "0x011963bc4d2fdd7ea55000feed069677bf6f3ade6dc4baec5b5c4c5f302fa554",
+      "txIndex": 29,
+      "batch": "Delegated / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-12T14:51:42.572Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-12T14:53:48.044Z",
+      "consumptionMs": 125472
+    },
+    {
+      "noteId": "0xc51fc429d9c750fa6afae408ceb42dfe59ddfe3fed36e815f4b5dd3d80d3edc7",
+      "txIndex": 30,
+      "batch": "Delegated / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-12T14:51:51.137Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-12T14:53:48.044Z",
+      "consumptionMs": 116907
+    },
+    {
+      "noteId": "0x88bbc1b1ccdbc19b99232d9b5cb583fc496c7fb1df33a21c16e7239e5b11f629",
+      "txIndex": 31,
+      "batch": "Local / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-12T14:51:57.289Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-12T14:53:48.044Z",
+      "consumptionMs": 110755
+    },
+    {
+      "noteId": "0x05165b1e99f55d1a1d744972323a3a370f41313758dc23464a3666cadbd0e202",
+      "txIndex": 32,
+      "batch": "Local / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-12T14:52:04.029Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-12T14:53:48.044Z",
+      "consumptionMs": 104015
+    },
+    {
+      "noteId": "0x32301df8b419a36ffda224b0970c434dac329ad99d0c1eefde12538217aa4780",
+      "txIndex": 33,
+      "batch": "Local / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-12T14:52:09.713Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-12T14:53:48.044Z",
+      "consumptionMs": 98331
+    },
+    {
+      "noteId": "0x8e2e2702a44b5114af991d3146b92519df4ab82ca10a1191c87e729102b4e476",
+      "txIndex": 34,
+      "batch": "Local / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-12T14:52:15.773Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-12T14:53:48.044Z",
+      "consumptionMs": 92271
+    },
+    {
+      "noteId": "0xc82e319b7a3ea3348381c36bb2dd29357d1d8e0cd887f0ef94e1470cfc7c4d4d",
+      "txIndex": 35,
+      "batch": "Local / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-12T14:52:21.725Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-12T14:53:48.044Z",
+      "consumptionMs": 86319
+    },
+    {
+      "noteId": "0xaaab06cbd87e7025b2c5ba028fc2c5ace9020e356dd5489356a24ebbdcc84e20",
+      "txIndex": 36,
+      "batch": "Local / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-12T14:52:28.065Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-12T14:53:48.044Z",
+      "consumptionMs": 79979
+    },
+    {
+      "noteId": "0xaee46a19ae05e77f36c2ae913f63dd1efb17169c3e7520aafa99f2ac43952293",
+      "txIndex": 37,
+      "batch": "Local / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-12T14:52:33.755Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-12T14:53:48.044Z",
+      "consumptionMs": 74289
+    },
+    {
+      "noteId": "0x5292ddb53c6a9bd4b64b0dbc7279a934fa7440e81177a125b9b62063d845811a",
+      "txIndex": 38,
+      "batch": "Local / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-12T14:52:40.180Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-12T14:53:48.044Z",
+      "consumptionMs": 67864
+    },
+    {
+      "noteId": "0xc9a8398c2eed9586aa80d41d7049dd3dd914a708607641585c2741375eb4cf24",
+      "txIndex": 39,
+      "batch": "Local / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-12T14:52:46.785Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-12T14:53:48.044Z",
+      "consumptionMs": 61259
+    },
+    {
+      "noteId": "0x87a51a1ddb476c92ceaeecdb8905d8f58668c9178acbaeaf4c3e70c679ca49b5",
+      "txIndex": 40,
+      "batch": "Local / Public",
+      "noteType": "public",
+      "sentAt": "2026-04-12T14:52:53.499Z",
+      "status": "consumed",
+      "consumedAt": "2026-04-12T14:53:48.044Z",
+      "consumptionMs": 54545
+    }
+  ],
+  "batchSummaries": [
+    {
+      "name": "Delegated / Private",
+      "provingMethod": "delegated",
+      "noteType": "private",
+      "totalTxs": 10,
+      "successfulTxs": 10,
+      "failedTxs": 0,
+      "avgDurationMs": 8444,
+      "minDurationMs": 7258,
+      "maxDurationMs": 9365,
+      "durations": [
+        8476,
+        8833,
+        8429,
+        9365,
+        8844,
+        7813,
+        8614,
+        8182,
+        8624,
+        7258
+      ]
+    },
+    {
+      "name": "Local / Private",
+      "provingMethod": "local",
+      "noteType": "private",
+      "totalTxs": 10,
+      "successfulTxs": 10,
+      "failedTxs": 0,
+      "avgDurationMs": 6484,
+      "minDurationMs": 5690,
+      "maxDurationMs": 6956,
+      "durations": [
+        6956,
+        6791,
+        6893,
+        6527,
+        6753,
+        6753,
+        6432,
+        5690,
+        6097,
+        5952
+      ]
+    },
+    {
+      "name": "Delegated / Public",
+      "provingMethod": "delegated",
+      "noteType": "public",
+      "totalTxs": 10,
+      "successfulTxs": 10,
+      "failedTxs": 0,
+      "avgDurationMs": 8407,
+      "minDurationMs": 7258,
+      "maxDurationMs": 8850,
+      "durations": [
+        8157,
+        8513,
+        8546,
+        8850,
+        8102,
+        8632,
+        7258,
+        8738,
+        8712,
+        8564
+      ]
+    },
+    {
+      "name": "Local / Public",
+      "provingMethod": "local",
+      "noteType": "public",
+      "totalTxs": 10,
+      "successfulTxs": 10,
+      "failedTxs": 0,
+      "avgDurationMs": 6236,
+      "minDurationMs": 5683,
+      "maxDurationMs": 6739,
+      "durations": [
+        6151,
+        6739,
+        5683,
+        6060,
+        5951,
+        6340,
+        5690,
+        6425,
+        6605,
+        6714
+      ]
+    }
+  ],
+  "ntlReport": {
+    "totalSent": 40,
+    "totalReceived": 20,
+    "missing": [
+      {
+        "noteId": "0xefdfda31507c2e9092afccd2385c0de734614e73afc42988bb45b9f67bbadeba",
+        "txIndex": 1,
+        "batch": "Delegated / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-12T14:48:06.242Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0x9ef1291290b1d41bc6b9a451ccbb07282634efb96b7c28a63e557edcf2bf2b01",
+        "txIndex": 2,
+        "batch": "Delegated / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-12T14:48:15.088Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0x9cc780713f2fe7c69aece621e55cb06e1aecaba9a949b204dd3c3436f4e8a11f",
+        "txIndex": 3,
+        "batch": "Delegated / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-12T14:48:23.517Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0xdc8585a2b145125e60e097831c56a705cf05f7a1dec7a9ef8e4c2dcdd035d2a6",
+        "txIndex": 4,
+        "batch": "Delegated / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-12T14:48:32.882Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0x109c4737a40f5c1a0b721ed97fd213c7d7ff5cc3b26faa4b30e42e3bad5542dd",
+        "txIndex": 5,
+        "batch": "Delegated / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-12T14:48:41.726Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0x85e6edc99219a8f15d70bb623423c066476d5ba5a2ae79ed1fd74fb2393c1fd1",
+        "txIndex": 6,
+        "batch": "Delegated / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-12T14:48:49.539Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0x8549de398b4858e873a3c834785320de644e911939c40caf777ec76fb66278ec",
+        "txIndex": 7,
+        "batch": "Delegated / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-12T14:48:58.154Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0xec26741ad690ad207129130ca2161a0968fda0353d9c812bb34211031261609e",
+        "txIndex": 8,
+        "batch": "Delegated / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-12T14:49:06.336Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0x3fd645be6e33a1c8a707a459e32a6a4ba3ec0f61b5ac4e9f30f56618a9e644c6",
+        "txIndex": 9,
+        "batch": "Delegated / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-12T14:49:14.961Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0x7e154748944fbf7a0b700a97687ad6aa65febb89d474fc31a06dc566cf59de3f",
+        "txIndex": 10,
+        "batch": "Delegated / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-12T14:49:22.219Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0x8acdd07ed822f85ec0c312ef94e5d0c8c89e1bdef842c5a7fc140df63cbd6ef3",
+        "txIndex": 11,
+        "batch": "Local / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-12T14:49:29.175Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0x5404e8bfca2448a8fbc0237f0ed5af2e4d22868a1e864a56324e46700a71c55e",
+        "txIndex": 12,
+        "batch": "Local / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-12T14:49:35.966Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0xcc712eedfd7f65926fa1f3644299cdce61e420dbd997be1ece8aed745ae33a1b",
+        "txIndex": 13,
+        "batch": "Local / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-12T14:49:42.859Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0xe7aab4df8a5feaf158f43c397247d2bc6dbbd9aad932e83f8b879d976eec02e8",
+        "txIndex": 14,
+        "batch": "Local / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-12T14:49:49.386Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0x2d5f5fc9f475f13ddc2685d7114b094f72760b073fa03cce3b465130419206d2",
+        "txIndex": 15,
+        "batch": "Local / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-12T14:49:56.139Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0xd74649cced667535b4c25f5d7d011291baf8dcea24131ca3f085743d7a43a490",
+        "txIndex": 16,
+        "batch": "Local / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-12T14:50:02.892Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0x0fe43a590960f52a35040ed4f652d6713058dda090e5c3c083da55f2ef77f9b9",
+        "txIndex": 17,
+        "batch": "Local / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-12T14:50:09.324Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0x8a0d28a61b90265eee0f734dcf55085861ebfd4c46bc573dcf534c6a503f03b3",
+        "txIndex": 18,
+        "batch": "Local / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-12T14:50:15.014Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0x7ba5b065b5aa3a8694b8adbf50c65c8cb8719d972cf0a7a134d0346ff852aefa",
+        "txIndex": 19,
+        "batch": "Local / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-12T14:50:21.111Z",
+        "status": "problem"
+      },
+      {
+        "noteId": "0x99a82615b61572ebfb7a00512254ef2594e200a9c5ee475552d3ec955c87366c",
+        "txIndex": 20,
+        "batch": "Local / Private",
+        "noteType": "private",
+        "sentAt": "2026-04-12T14:50:27.064Z",
+        "status": "problem"
+      }
+    ],
+    "delayed": []
+  },
+  "expectedStateNotes": [],
+  "issues": [
+    "PROBLEM: Note from tx #1 (private) stuck for >20min — 0xefdfda31507c2e9092afccd2385c0de734614e73afc42988bb45b9f67bbadeba",
+    "PROBLEM: Note from tx #2 (private) stuck for >20min — 0x9ef1291290b1d41bc6b9a451ccbb07282634efb96b7c28a63e557edcf2bf2b01",
+    "PROBLEM: Note from tx #3 (private) stuck for >20min — 0x9cc780713f2fe7c69aece621e55cb06e1aecaba9a949b204dd3c3436f4e8a11f",
+    "PROBLEM: Note from tx #4 (private) stuck for >20min — 0xdc8585a2b145125e60e097831c56a705cf05f7a1dec7a9ef8e4c2dcdd035d2a6",
+    "PROBLEM: Note from tx #5 (private) stuck for >20min — 0x109c4737a40f5c1a0b721ed97fd213c7d7ff5cc3b26faa4b30e42e3bad5542dd",
+    "PROBLEM: Note from tx #6 (private) stuck for >20min — 0x85e6edc99219a8f15d70bb623423c066476d5ba5a2ae79ed1fd74fb2393c1fd1",
+    "PROBLEM: Note from tx #7 (private) stuck for >20min — 0x8549de398b4858e873a3c834785320de644e911939c40caf777ec76fb66278ec",
+    "PROBLEM: Note from tx #8 (private) stuck for >20min — 0xec26741ad690ad207129130ca2161a0968fda0353d9c812bb34211031261609e",
+    "PROBLEM: Note from tx #9 (private) stuck for >20min — 0x3fd645be6e33a1c8a707a459e32a6a4ba3ec0f61b5ac4e9f30f56618a9e644c6",
+    "PROBLEM: Note from tx #10 (private) stuck for >20min — 0x7e154748944fbf7a0b700a97687ad6aa65febb89d474fc31a06dc566cf59de3f",
+    "PROBLEM: Note from tx #11 (private) stuck for >20min — 0x8acdd07ed822f85ec0c312ef94e5d0c8c89e1bdef842c5a7fc140df63cbd6ef3",
+    "PROBLEM: Note from tx #12 (private) stuck for >20min — 0x5404e8bfca2448a8fbc0237f0ed5af2e4d22868a1e864a56324e46700a71c55e",
+    "PROBLEM: Note from tx #13 (private) stuck for >20min — 0xcc712eedfd7f65926fa1f3644299cdce61e420dbd997be1ece8aed745ae33a1b",
+    "PROBLEM: Note from tx #14 (private) stuck for >20min — 0xe7aab4df8a5feaf158f43c397247d2bc6dbbd9aad932e83f8b879d976eec02e8",
+    "PROBLEM: Note from tx #15 (private) stuck for >20min — 0x2d5f5fc9f475f13ddc2685d7114b094f72760b073fa03cce3b465130419206d2",
+    "PROBLEM: Note from tx #16 (private) stuck for >20min — 0xd74649cced667535b4c25f5d7d011291baf8dcea24131ca3f085743d7a43a490",
+    "PROBLEM: Note from tx #17 (private) stuck for >20min — 0x0fe43a590960f52a35040ed4f652d6713058dda090e5c3c083da55f2ef77f9b9",
+    "PROBLEM: Note from tx #18 (private) stuck for >20min — 0x8a0d28a61b90265eee0f734dcf55085861ebfd4c46bc573dcf534c6a503f03b3",
+    "PROBLEM: Note from tx #19 (private) stuck for >20min — 0x7ba5b065b5aa3a8694b8adbf50c65c8cb8719d972cf0a7a134d0346ff852aefa",
+    "PROBLEM: Note from tx #20 (private) stuck for >20min — 0x99a82615b61572ebfb7a00512254ef2594e200a9c5ee475552d3ec955c87366c",
+    "NTL: Private note from tx #1 not received — 0xefdfda31507c2e9092afccd2385c0de734614e73afc42988bb45b9f67bbadeba",
+    "NTL: Private note from tx #2 not received — 0x9ef1291290b1d41bc6b9a451ccbb07282634efb96b7c28a63e557edcf2bf2b01",
+    "NTL: Private note from tx #3 not received — 0x9cc780713f2fe7c69aece621e55cb06e1aecaba9a949b204dd3c3436f4e8a11f",
+    "NTL: Private note from tx #4 not received — 0xdc8585a2b145125e60e097831c56a705cf05f7a1dec7a9ef8e4c2dcdd035d2a6",
+    "NTL: Private note from tx #5 not received — 0x109c4737a40f5c1a0b721ed97fd213c7d7ff5cc3b26faa4b30e42e3bad5542dd",
+    "NTL: Private note from tx #6 not received — 0x85e6edc99219a8f15d70bb623423c066476d5ba5a2ae79ed1fd74fb2393c1fd1",
+    "NTL: Private note from tx #7 not received — 0x8549de398b4858e873a3c834785320de644e911939c40caf777ec76fb66278ec",
+    "NTL: Private note from tx #8 not received — 0xec26741ad690ad207129130ca2161a0968fda0353d9c812bb34211031261609e",
+    "NTL: Private note from tx #9 not received — 0x3fd645be6e33a1c8a707a459e32a6a4ba3ec0f61b5ac4e9f30f56618a9e644c6",
+    "NTL: Private note from tx #10 not received — 0x7e154748944fbf7a0b700a97687ad6aa65febb89d474fc31a06dc566cf59de3f",
+    "NTL: Private note from tx #11 not received — 0x8acdd07ed822f85ec0c312ef94e5d0c8c89e1bdef842c5a7fc140df63cbd6ef3",
+    "NTL: Private note from tx #12 not received — 0x5404e8bfca2448a8fbc0237f0ed5af2e4d22868a1e864a56324e46700a71c55e",
+    "NTL: Private note from tx #13 not received — 0xcc712eedfd7f65926fa1f3644299cdce61e420dbd997be1ece8aed745ae33a1b",
+    "NTL: Private note from tx #14 not received — 0xe7aab4df8a5feaf158f43c397247d2bc6dbbd9aad932e83f8b879d976eec02e8",
+    "NTL: Private note from tx #15 not received — 0x2d5f5fc9f475f13ddc2685d7114b094f72760b073fa03cce3b465130419206d2",
+    "NTL: Private note from tx #16 not received — 0xd74649cced667535b4c25f5d7d011291baf8dcea24131ca3f085743d7a43a490",
+    "NTL: Private note from tx #17 not received — 0x0fe43a590960f52a35040ed4f652d6713058dda090e5c3c083da55f2ef77f9b9",
+    "NTL: Private note from tx #18 not received — 0x8a0d28a61b90265eee0f734dcf55085861ebfd4c46bc573dcf534c6a503f03b3",
+    "NTL: Private note from tx #19 not received — 0x7ba5b065b5aa3a8694b8adbf50c65c8cb8719d972cf0a7a134d0346ff852aefa",
+    "NTL: Private note from tx #20 not received — 0x99a82615b61572ebfb7a00512254ef2594e200a9c5ee475552d3ec955c87366c"
+  ]
+}

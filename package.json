@@ -1,0 +1,38 @@
+{
+  "name": "wallet-agentic",
+  "version": "1.0.0",
+  "description": "Agentic testing automation system for Miden wallet transactions",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsx src/index.ts",
+    "test:full": "tsx src/index.ts --suite full",
+    "test:faucet": "tsx src/index.ts --suite faucet",
+    "test:send": "tsx src/index.ts --suite send-receive",
+    "test:notes": "tsx src/index.ts --suite notes",
+    "test:proving": "tsx src/index.ts --suite proving",
+    "test:concurrent": "tsx src/index.ts --suite concurrent",
+    "test:stuck-notes": "tsx src/index.ts --suite stuck-notes",
+    "test:ntl": "tsx src/index.ts --suite ntl",
+    "test:cross-wallet": "tsx src/index.ts --suite cross-wallet",
+    "test:resync": "tsx src/index.ts --suite resync",
+    "test:resilience": "tsx src/index.ts --suite resilience",
+    "report": "tsx src/index.ts --report-only",
+    "scheduler": "tsx src/index.ts --scheduler",
+    "db:reset": "tsx src/store/reset.ts",
+    "test:matrix": "tsx src/scripts/transaction-matrix.ts"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "^1.14.3",
+    "@grpc/proto-loader": "^0.8.0",
+    "better-sqlite3": "^11.0.0",
+    "dotenv": "^16.4.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.0",
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

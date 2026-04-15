@@ -1,0 +1,48 @@
+# NTL Manual Check — 20 Private Notes from Matrix Run b3zp3wkdz
+# Run date: 2026-04-14 (matrix test crashed during Batch 4 on testnet RPC outage)
+# Purpose: verify whether these private notes delivered via NTL when testnet next stabilizes
+#
+# Source: run log tail showed all 20 committed on-chain from sender A to recipient B
+# Note IDs are 18-char prefixes as logged; full 64-char IDs are only in wallet-a's local store
+#
+# Delegated / Private (txs 1-10)
+0x549ee3d0963cad87
+0x4942d253cf1b2136
+0xbf2b7ec24193fec0
+0x6ce3e382c07781e6
+0x2a0b727f312ef36b
+0x2e8f61079a2dc13a
+0x15550c953dd16e99
+0xf5c2ec51d4e28763
+0xcf5327afdb349273
+0xc77dc4f218a74c98
+#
+# Local / Private (txs 11-20)
+0x0a0c76cac6e1ccab
+0x7e817efa075a205c
+0x65aff2495dad4ee5
+0x375cbc7eadccc3d1
+0x9cf947bf902053be
+0x25e8b07edc9b4662
+0x294570b4dd5d1cdc
+0x093334e5f6985fcc
+0xef1744bc92a846cd
+0x0959ad229f4f4866
+#
+# ── Manual check procedure (when testnet is stable) ──
+#
+# 1. Verify sender side (wallet A) — are any stuck in Expected state?
+#    cd data/wallet-a && miden-client sync && miden-client notes --list expected
+#    Cross-reference output against the 20 prefixes above.
+#    Any match = NTL delivery failed for that note (the known bug fingerprint).
+#
+# 2. Verify recipient side (wallet B) — did any arrive?
+#    cd data/wallet-b && miden-client sync && miden-client notes --fetch
+#    cd data/wallet-b && miden-client notes --list consumable
+#    Cross-reference output against the 20 prefixes above.
+#    Matches = NTL delivered successfully. Non-matches = still pending or lost.
+#
+# 3. Compute delivery rate:
+#    delivered = count of prefixes found in wallet-b notes --list consumable
+#    stuck = count of prefixes found in wallet-a notes --list expected
+#    unknown = 20 - delivered - stuck
