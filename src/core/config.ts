@@ -35,6 +35,7 @@ export function loadConfig(): AppConfig {
     slack: {
       channelId: env('SLACK_CHANNEL_ID', ''),
       channelName: env('SLACK_REPORT_CHANNEL_NAME', 'wallet-testing'),
+      webhookUrl: env('SLACK_WEBHOOK_URL', ''),
     },
     scheduler: {
       morningHour: envInt('MORNING_RUN_HOUR', 8),

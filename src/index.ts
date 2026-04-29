@@ -8,6 +8,7 @@ import { MidenWalletClient } from './chains/miden/wallet.js';
 import { MidenRpcClient } from './chains/miden/provider.js';
 import { createDataStore } from './store/db.js';
 import { QAScheduler } from './scheduler/scheduler.js';
+import { createWebhookSender } from './reporting/slack-webhook.js';
 
 async function main() {
   const args = process.argv.slice(2);
@@ -82,7 +83,10 @@ async function main() {
 
   // Scheduler mode: run matrix test on morning/evening schedule
   if (schedulerMode) {
-    const scheduler = new QAScheduler(config);
+    const slackSend = config.slack.webhookUrl
+      ? createWebhookSender(config.slack.webhookUrl)
+      : undefined;
+    const scheduler = new QAScheduler(config, slackSend);
 
     // Handle graceful shutdown
     const shutdown = async () => {

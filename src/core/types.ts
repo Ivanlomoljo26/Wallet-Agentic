@@ -208,6 +208,7 @@ export interface AppConfig {
   slack: {
     channelId: string;
     channelName: string;
+    webhookUrl: string;
   };
   extensionWallet: {
     delegated: { avgMs: number; minMs: number; maxMs: number };
